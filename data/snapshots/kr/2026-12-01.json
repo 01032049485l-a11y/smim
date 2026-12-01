@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1201",
  "issue_no": 81,
- "published_at": "2026-12-01T18:48:05+09:00",
+ "published_at": "2026-12-01T19:09:07+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chao4zoG417mUFyJbesmY'}",
+  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chapg3fyn36Pd3fvVTsRr'}",
   "consecutive_failure_days": 72
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1325.51,
-    "change": -5.96,
-    "change_pct": -0.45,
+    "value": 1325.88,
+    "change": -5.59,
+    "change_pct": -0.42,
     "trend": "down",
     "trend_label": "하락세",
     "series": [
@@ -141,7 +141,7 @@
      1342.97,
      1343.53,
      1331.47,
-     1325.51
+     1325.88
     ]
    }
   ],
@@ -158,9 +158,89 @@
  "rejected": [],
  "newsroom": [
   {
-   "title": "입주 앞두고 가격 뚝뚝…5000만원 이상 ‘분양권 마피’ 석달새 2배로",
-   "url": "https://www.sedaily.com/article/20121481?ref=naver",
-   "published": "2026-12-01 18:45",
+   "title": "‘AI 버블론’ 속 스타트업 투자 숨 고르기…K-컬처·의료 AI 기업 주목",
+   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/01/2026120180222.html",
+   "published": "2026-12-01 19:06",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[베트남 증시] 계절적 강세·정책 지원 기대 속 상승...신용등급 상향 소...",
+   "url": "https://www.newspim.com/news/view/20261201001279",
+   "published": "2026-12-01 19:06",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"18년 만에 꺼낸 '증안펀드', 코스피 방파제 될까\"",
+   "url": "https://www.betanews.net/article/view/beta202612010169",
+   "published": "2026-12-01 19:04",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "금리 상승 국면 진입하나…KB금융·DB손해보험 투자전략 달라진다",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510169",
+   "published": "2026-12-01 19:00",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[강남視角] 증안펀드와 코스피 PBR 1배",
+   "url": "https://www.fnnews.com/news/202612011857264386",
+   "published": "2026-12-01 18:58",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[시사플랫폼] 정준호, “내부 갈등 빨리 수습하고 민생에 집중해야…통...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727210&ref=A",
+   "published": "2026-12-01 18:56",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[올댓차이나] 홍콩 증시, 기술주 차익매물로 나흘 만에 반락 마감…H주...",
+   "url": "https://www.newsis.com/view/NISX20261201_0003891379",
+   "published": "2026-12-01 18:53",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "계엄 후 2년…‘87년 합의’의 해체 [신진욱의 시선]",
+   "url": "https://www.hani.co.kr/arti/opinion/column/1290036.html",
+   "published": "2026-12-01 18:52",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "美日 이달 나란히 금리 올릴 듯…앤캐리 청산 공포 재연되나",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04496886645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-12-01 18:52",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "58% 폭등한 종목도 있다…11월 기관 돈 보따리 불린 대장주, 어디?",
+   "url": "https://www.wikitree.co.kr/articles/1179452",
+   "published": "2026-12-01 18:48",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "부동산 버블 붕괴 대비보다 더 급한 것 [세상읽기]",
+   "url": "https://www.hani.co.kr/arti/opinion/column/1290033.html",
+   "published": "2026-12-01 18:48",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -170,14 +250,6 @@
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447496",
    "published": "2026-12-01 18:42",
    "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "낸드값 하락 전환·D램 상승폭 둔화… ‘메모리 겨울’ 진짜 오나",
-   "url": "https://www.kmib.co.kr/article/20261201501719",
-   "published": "2026-12-01 18:37",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -198,22 +270,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "가온전선 주가 1.43% 상승…25만원선 촉각, 엔비디아 반등 속 AI 투자 향...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632364",
-   "published": "2026-12-01 18:34",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[단독] ‘베어허그 펀드’에 정책자금 투입 검토…시장 개입 우려",
-   "url": "https://www.hani.co.kr/arti/economy/economy_general/1290027.html",
-   "published": "2026-12-01 18:34",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "돌아온 5000피…'증안펀드' 시장 변동성 잡을까",
    "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338302",
    "published": "2026-12-01 18:32",
@@ -225,7 +281,7 @@
    "title": "[특징주] 젬백스, 환경오염제어사업 3,200억 원에 양도로 상한가 마감",
    "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36646",
    "published": "2026-12-01 18:26",
-   "topic": "반도체",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -242,14 +298,6 @@
    "url": "https://www.fnnews.com/news/202612011821178219",
    "published": "2026-12-01 18:22",
    "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "현대로템·씨에스윈드, 중공업 지수에서 빠진다",
-   "url": "https://www.fnnews.com/news/202612011819311950",
-   "published": "2026-12-01 18:20",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -281,7 +329,7 @@
    "title": "코스피, 1.2% 올라 4거래일째 상승...삼전·닉스 1% 내외 상승",
    "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126017",
    "published": "2026-12-01 18:14",
-   "topic": "증시",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -302,30 +350,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "“3.25%면 끝이라는데”...모건스탠리는 한은 금리 3.75% 찍었다",
-   "url": "https://www.ekn.kr/web/view.php?key=20261201025077354",
-   "published": "2026-12-01 18:08",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "6만 엔 안착한 닛케이 4일째 상승…미·일 금리 경계에 주춤",
-   "url": "https://www.g-enews.com/view.php?ud=202612011804387819e7e8286d56_1",
-   "published": "2026-12-01 18:08",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "돌아온 외국인에 코스피 나흘째 랠리…5280선 마감",
-   "url": "https://biz.sbs.co.kr/article_hub/20000350123?division=NAVER",
-   "published": "2026-12-01 18:07",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "떨어질 땐 ‘한몸’, 증시 오를 땐 ‘남남’…6만달러 또 깨진 비트코인",
    "url": "https://www.joongang.co.kr/article/25483645",
    "published": "2026-12-01 18:03",
@@ -334,25 +358,9 @@
    "watchlist_hits": []
   },
   {
-   "title": "외국인 1조원 '사자'…코스피 나흘째 상승, 코스닥은 하락",
-   "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200659",
-   "published": "2026-12-01 18:02",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "반복되는 '오너리스크'…사고 치는 '회장님'에 피멍 드는 개미들",
    "url": "https://www.ajunews.com/view/20261201130055954",
    "published": "2026-12-01 18:02",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[마감시황] 코스피, 외국인 순매수에 5280선 회복...반도체주 강세",
-   "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80054",
-   "published": "2026-12-01 17:54",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -366,18 +374,18 @@
    "watchlist_hits": []
   },
   {
-   "title": "李 대통령 “금리 조정 불가피”…국고채 금리 일제히 상승 [김혜란의 ...",
-   "url": "https://www.sedaily.com/article/20121401?ref=naver",
-   "published": "2026-12-01 17:41",
-   "topic": "환율·거시",
+   "title": "[마감시황] 코스피, 외국인 순매수에 5280선 회복...반도체주 강세",
+   "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80054",
+   "published": "2026-12-01 17:54",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "내년 코스피 8500선 간다…삼전닉스·2차전지가 반등 주도?",
-   "url": "https://www.dailian.co.kr/news/view/1722014/?sc=Naver",
-   "published": "2026-12-01 17:27",
-   "topic": "바이오",
+   "title": "李 대통령 “금리 조정 불가피”…국고채 금리 일제히 상승 [김혜란의 ...",
+   "url": "https://www.sedaily.com/article/20121401?ref=naver",
+   "published": "2026-12-01 17:41",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -465,14 +473,6 @@
    "title": "[도쿄환시] 달러-엔, 美 금리인상 관측 속 소폭 상승",
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447479",
    "published": "2026-12-01 16:10",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[매크로 인사이트] 김한진 박사 “연준 '가격 긴축' 효과 이미 진행 중…...",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010141&t=NN",
-   "published": "2026-12-01 16:01",
    "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
