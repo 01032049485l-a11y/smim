@@ -2,15 +2,15 @@
  "date": "2026-12-01",
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1201",
- "issue_no": 80,
- "published_at": "2026-12-01T18:21:34+09:00",
+ "issue_no": 81,
+ "published_at": "2026-12-01T18:30:31+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cham3makDQmMbATyrQwZ4'}",
+  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChamjLWzV7m3wsR6EDZ61'}",
   "consecutive_failure_days": 72
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1325.63,
-    "change": -5.84,
-    "change_pct": -0.44,
+    "value": 1325.91,
+    "change": -5.56,
+    "change_pct": -0.42,
     "trend": "down",
     "trend_label": "하락세",
     "series": [
@@ -141,7 +141,7 @@
      1342.97,
      1343.53,
      1331.47,
-     1325.63
+     1325.91
     ]
    }
   ],
@@ -157,6 +157,30 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "[특징주] 젬백스, 환경오염제어사업 3,200억 원에 양도로 상한가 마감",
+   "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36646",
+   "published": "2026-12-01 18:26",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "“머스크가 전기가 ‘많이’ 급하다네요”…한 마디에 韓 전력주도 급등",
+   "url": "https://www.mk.co.kr/article/12223148",
+   "published": "2026-12-01 18:24",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"AI가 고르는 '에이전틱 뱅킹' 시대 대비\"",
+   "url": "https://www.fnnews.com/news/202612011821178219",
+   "published": "2026-12-01 18:22",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "현대로템·씨에스윈드, 중공업 지수에서 빠진다",
    "url": "https://www.fnnews.com/news/202612011819311950",
@@ -294,14 +318,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "반도체 반등해도 ELS 상환은 ‘먼 길’…이달 조기상환이 고비",
-   "url": "https://www.etoday.co.kr/news/view/2655449",
-   "published": "2026-12-01 18:02",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "반복되는 '오너리스크'…사고 치는 '회장님'에 피멍 드는 개미들",
    "url": "https://www.ajunews.com/view/20261201130055954",
    "published": "2026-12-01 18:02",
@@ -326,14 +342,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "'증시 특수'에 웃었던 저축은행…3분기 순익 급감",
-   "url": "https://news.mtn.co.kr/article/2026120116352868251",
-   "published": "2026-12-01 17:56",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[오늘의 주목주] LS일렉트릭 주가 7%대 올라, 코스피 '외국인 매수세'에...",
    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453430",
    "published": "2026-12-01 17:54",
@@ -345,7 +353,7 @@
    "title": "[마감시황] 코스피, 외국인 순매수에 5280선 회복...반도체주 강세",
    "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80054",
    "published": "2026-12-01 17:54",
-   "topic": "증시",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -369,14 +377,6 @@
    "title": "내년 코스피 8500선 간다…삼전닉스·2차전지가 반등 주도?",
    "url": "https://www.dailian.co.kr/news/view/1722014/?sc=Naver",
    "published": "2026-12-01 17:27",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 외인 매수에 힘입어 1.2% 올라…4거래일째 상승",
-   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328253",
-   "published": "2026-12-01 17:22",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
