@@ -2,15 +2,15 @@
  "date": "2026-12-03",
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1203",
- "issue_no": 81,
- "published_at": "2026-12-03T01:01:40+09:00",
+ "issue_no": 82,
+ "published_at": "2026-12-03T01:20:23+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdBNEfUbFaKvCx8UuAwX'}",
+  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdCo3tthQbsn6VwnxWCd'}",
   "consecutive_failure_days": 73
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1325.96,
-    "change": 1.98,
-    "change_pct": 0.15,
+    "value": 1326.04,
+    "change": 2.06,
+    "change_pct": 0.16,
     "trend": "down",
     "trend_label": "하락세",
     "series": [
@@ -141,10 +141,16 @@
      1343.53,
      1331.47,
      1323.98,
-     1325.96
+     1326.04
     ]
    }
-  ]
+  ],
+  "up": 1330,
+  "down": 1123,
+  "flat": 268,
+  "up_ratio": 48.9,
+  "mood": "혼조",
+  "sectors": []
  },
  "new_entries": [],
  "holdings": [],
@@ -156,6 +162,22 @@
   }
  ],
  "newsroom": [
+  {
+   "title": "[GAM] 서밋 테라퓨틱스 ① FDA 승인 거절 열흘 만에 V자 반등",
+   "url": "https://www.newspim.com/news/view/20261203000018",
+   "published": "2026-12-03 01:04",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[GAM] 서밋 테라퓨틱스 ② '키트루다 후계자' 레이스 선두 굳혔다",
+   "url": "https://www.newspim.com/news/view/20261203000019",
+   "published": "2026-12-03 01:04",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "뉴욕증시, 반도체주 약세에 혼조 출발… 다우 오르고 나스닥 하락",
    "url": "https://biz.chosun.com/international/international_economy/2026/12/03/5ZHMBMQT2VG5ZGUZG5NXXQUV3M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -449,22 +471,6 @@
    "url": "http://coinreaders.com/275167",
    "published": "2026-12-02 19:30",
    "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"적정 밸류 먼저 세워야 협상 'Go'… 전략적 딜 설계가 해법\"",
-   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81317",
-   "published": "2026-12-02 19:14",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "우량기업에 '안전 투자'…모험 잊은 국민성장펀드",
-   "url": "https://www.hankyung.com/article/2026120254061",
-   "published": "2026-12-02 18:50",
-   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
