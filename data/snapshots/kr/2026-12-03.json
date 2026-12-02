@@ -1,0 +1,501 @@
+{
+ "date": "2026-12-03",
+ "market_group": "KR",
+ "report_id": "SMIM-KR-2026-1203",
+ "issue_no": 81,
+ "published_at": "2026-12-03T01:01:40+09:00",
+ "status": "ai_failure",
+ "status_detail": {
+  "ai_attempts": 1,
+  "ai_failures": 1,
+  "ai_fail_rate": 1.0,
+  "ai_error_kind": "billing",
+  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdBNEfUbFaKvCx8UuAwX'}",
+  "consecutive_failure_days": 73
+ },
+ "models": {
+  "bull": "claude-haiku-4-5-20251001",
+  "bear": "claude-haiku-4-5-20251001",
+  "judge": "claude-sonnet-5",
+  "news": "claude-haiku-4-5-20251001"
+ },
+ "market": {
+  "indices": [
+   {
+    "label": "코스피",
+    "ticker": "KOSPI",
+    "value": 5348.86,
+    "change": 64.28,
+    "change_pct": 1.22,
+    "trend": "up",
+    "trend_label": "상승세",
+    "series": [
+     5533.77,
+     5550.3,
+     5469.47,
+     5638.34,
+     6012.44,
+     5937.66,
+     5730.74,
+     5859.08,
+     5648.79,
+     5683.8,
+     5383.8,
+     5059.69,
+     5018.85,
+     5239.13,
+     5375.36,
+     5342.73,
+     5290.53,
+     5100.5,
+     4968.48,
+     5067.44,
+     5137.89,
+     4869.96,
+     4708.54,
+     5006.03,
+     4697.51,
+     4711.21,
+     4915.68,
+     5221.17,
+     5284.58,
+     5348.86
+    ]
+   },
+   {
+    "label": "코스닥",
+    "ticker": "KOSDAQ",
+    "value": 732.2,
+    "change": 0.48,
+    "change_pct": 0.07,
+    "trend": "up",
+    "trend_label": "상승세",
+    "series": [
+     764.1,
+     751.69,
+     727.21,
+     743.83,
+     771.28,
+     753.23,
+     724.38,
+     734.36,
+     704.39,
+     714.95,
+     678.41,
+     644.27,
+     638.97,
+     667.61,
+     705.1,
+     696.53,
+     699.66,
+     665.65,
+     650.06,
+     662.81,
+     684.81,
+     645.68,
+     635.45,
+     665.88,
+     650.64,
+     655.71,
+     708.99,
+     736.55,
+     731.72,
+     732.2
+    ]
+   },
+   {
+    "label": "원/달러",
+    "ticker": "USDKRW",
+    "value": 1325.96,
+    "change": 1.98,
+    "change_pct": 0.15,
+    "trend": "down",
+    "trend_label": "하락세",
+    "series": [
+     1325.59,
+     1325.99,
+     1321.76,
+     1324.77,
+     1326.81,
+     1340.34,
+     1337.98,
+     1325.52,
+     1344.81,
+     1342.9,
+     1340.07,
+     1356.34,
+     1362.7,
+     1343.84,
+     1341.91,
+     1336.26,
+     1333.78,
+     1333.25,
+     1335.67,
+     1333.01,
+     1330.4,
+     1334.79,
+     1344.31,
+     1341.02,
+     1342.65,
+     1342.97,
+     1343.53,
+     1331.47,
+     1323.98,
+     1325.96
+    ]
+   }
+  ]
+ },
+ "new_entries": [],
+ "holdings": [],
+ "exits": [],
+ "rejected": [
+  {
+   "name": "비나텍",
+   "reason": "리스크 공시: 전환사채, 거래정지"
+  }
+ ],
+ "newsroom": [
+  {
+   "title": "뉴욕증시, 반도체주 약세에 혼조 출발… 다우 오르고 나스닥 하락",
+   "url": "https://biz.chosun.com/international/international_economy/2026/12/03/5ZHMBMQT2VG5ZGUZG5NXXQUV3M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published": "2026-12-03 00:58",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "825조원 내년도 예산안, 본회의 통과…정부안서 4조1천억원 순증",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=294123",
+   "published": "2026-12-03 00:56",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "엔비디아 GTC 행사에 깜짝 등장한 젠슨 황…\"매우 기쁘다\"",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447738",
+   "published": "2026-12-03 00:54",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "뉴욕 증시, AI 관련 주 매도세에 혼조 출발...엔비디아 3% 이상↓",
+   "url": "https://www.ytn.co.kr/_ln/0104_202612030051180182",
+   "published": "2026-12-03 00:51",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "뉴욕증시, AI주 매도세에 혼조…엔비디아 4%↓",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102517",
+   "published": "2026-12-03 00:50",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "1주택 종부세 공제 상향·200조 미래대응기금 신설…예산부수법안 본회...",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905390",
+   "published": "2026-12-03 00:46",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "서학개미, 11월 美주식 7조3천억원 순매수…올해 최대",
+   "url": "http://www.kjdaily.com/article.php?aid=1796225756694123276",
+   "published": "2026-12-03 00:38",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "개인은 인버스·외국인은 레버리지…증시 반등에 엇갈린 투자",
+   "url": "http://www.kjdaily.com/article.php?aid=1796225290694122276",
+   "published": "2026-12-03 00:30",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼성전기 주가 5%대 상승…장중 103만원선 넘어서",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632722",
+   "published": "2026-12-03 00:30",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피200 ETF 거래대금 6조원대…인버스 비중 확대",
+   "url": "http://www.kjdaily.com/article.php?aid=1796225268694152276",
+   "published": "2026-12-03 00:30",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 1.22% 상승 5,348…삼성전기 2.9% 상승·현대차 3.6% 하락",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632721",
+   "published": "2026-12-03 00:26",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "AI 전력 ETF 7%대 상승…반도체 레버리지도 강세",
+   "url": "http://www.kjdaily.com/article.php?aid=1796224960694155276",
+   "published": "2026-12-03 00:24",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의...",
+   "url": "https://www.hankyung.com/article/202612025894i",
+   "published": "2026-12-03 00:17",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "노랑풍선 주식 회전율 121%…대원전선 거래 활발",
+   "url": "http://www.kjdaily.com/article.php?aid=1796224290694250276",
+   "published": "2026-12-03 00:14",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "‘112만원 → 68만원’ 녹아내린 금… 강달러·금리인상에 밀렸다",
+   "url": "https://www.kmib.co.kr/article/20261202502416",
+   "published": "2026-12-03 00:13",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "비츠로테크·서남 주가 20%대 급등…전력주 강세",
+   "url": "http://www.kjdaily.com/article.php?aid=1796224159694249276",
+   "published": "2026-12-03 00:12",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "뷰티주 강세 속 패션·섬유주 종목별 차별화 지속",
+   "url": "https://okfashion.co.kr/detail.php?number=64462&thread=62r04",
+   "published": "2026-12-03 00:10",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "한샘·에코프로비엠 공매도 비중 급등…엘앤에프 366억원",
+   "url": "http://www.kjdaily.com/article.php?aid=1796223980694251276",
+   "published": "2026-12-03 00:08",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "내년 '유통업 성장·소비 회복'…임금 상승과 고용 증가에 달렸다",
+   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38731",
+   "published": "2026-12-03 00:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "미 달러화 강보합…유가 상승 속 달러-엔 4개월來 최고",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447735",
+   "published": "2026-12-02 23:48",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "미국증시 혼조…젠슨 황 의회 증언에 엔비디아 3%↓",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16291763",
+   "published": "2026-12-02 23:44",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "종부세 실거주 공제 14억으로…가상자산 과세 2년 유예·미래대응기금 ...",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131328",
+   "published": "2026-12-02 23:20",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "BNK 턱밑 쫓아온 JB, 내실 다지는 iM…지역 금융지주 3色 경쟁",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141614",
+   "published": "2026-12-02 22:58",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "실거주 1주택 종부세 공제 14억…전기차 세액공제·주가누르기 방지법 ...",
+   "url": "https://www.viva100.com/article/20261202501563",
+   "published": "2026-12-02 22:48",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"안 하면 손해\"...주식해서 돈 잃느니, 너도나도 가입한다는 '이것'",
+   "url": "https://www.wikitree.co.kr/articles/1179870",
+   "published": "2026-12-02 22:38",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "아이브스 \"젠슨 황 증언만 넘기면 기술주 산타랠리…공포는 거의 정점\"",
+   "url": "https://www.newspim.com/news/view/20261202000296",
+   "published": "2026-12-02 22:32",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "실거주 1주택자 종부세 공제 14억원으로… 가상자산 과세 2029년으로 유...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3454230",
+   "published": "2026-12-02 22:20",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[속보] 실거주 1주택자 기본공제 14억 상향 등 예산안 부수법안 본회의...",
+   "url": "https://www.hankookilbo.com/news/article/A2026112618140004750?did=NA",
+   "published": "2026-12-02 22:16",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "요즘 개미들은 안녕하신가?",
+   "url": "http://www.tongilnews.com/news/articleView.html?idxno=218445",
+   "published": "2026-12-02 22:16",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "종부세 실거주 차등·전기차 세액공제 등 예산부수법안 국회 본회의 통...",
+   "url": "https://www.newsis.com/view/NISX20261202_0003893298",
+   "published": "2026-12-02 21:51",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "AI 산업, 이제는 돈이 문제다…6000조 원 장부 밖 약정의 경고",
+   "url": "https://www.kpinews.kr/newsView/1065600276069521",
+   "published": "2026-12-02 20:55",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[미리보는 이데일리 신문]코인거래소 졸속 지분규제,법률 검토도 안했다",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04496886645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-12-02 20:21",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[올댓차이나] 홍콩 증시, 中 경기선행 불안에 속락 마감…H주 0.92%↓",
+   "url": "https://www.newsis.com/view/NISX20261202_0003893258",
+   "published": "2026-12-02 19:54",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[주식마감] '美 전력 인프라 법안 통과' 기대감에 선도전기 상한가... 대...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197067",
+   "published": "2026-12-02 19:40",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"증안펀드 신호 효과 기대…산타랠리 가능할 수도\"",
+   "url": "https://www.nocutnews.co.kr/news/6616240?utm_source=naver&utm_medium=article&utm_campaign=20261202193640",
+   "published": "2026-12-02 19:37",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "대신증권 \"AI가 깨운 원자재 슈퍼사이클…에너지·비철금속주 다시 뛴다...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510580",
+   "published": "2026-12-02 19:34",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[금리·물가 예측] 5년물 5.10% 확률 35%…하루 새 25%p 뛰었다",
+   "url": "http://coinreaders.com/275167",
+   "published": "2026-12-02 19:30",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"적정 밸류 먼저 세워야 협상 'Go'… 전략적 딜 설계가 해법\"",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81317",
+   "published": "2026-12-02 19:14",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "우량기업에 '안전 투자'…모험 잊은 국민성장펀드",
+   "url": "https://www.hankyung.com/article/2026120254061",
+   "published": "2026-12-02 18:50",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "현대차·기아 11월 미국 판매 엇갈려… 현대차 12% 감소, 기아 1% 증가",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=191746",
+   "published": "2026-12-02 18:46",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  }
+ ],
+ "ledger": {
+  "total": 5,
+  "win_rate": 0.0,
+  "avg_return": -11.63,
+  "median_return": -12.96,
+  "avg_days": 5,
+  "best": {
+   "name": "코웨이",
+   "return_pct": -6.2
+  },
+  "worst": {
+   "name": "뉴파워프라즈마",
+   "return_pct": -16.5
+  }
+ },
+ "universe_scanned": 6,
+ "ai_calls": 0,
+ "ai_usage": {
+  "by_model": {},
+  "estimated_cost_usd": 0.0
+ }
+}
