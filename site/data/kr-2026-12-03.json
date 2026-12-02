@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1203",
  "issue_no": 82,
- "published_at": "2026-12-03T02:16:29+09:00",
+ "published_at": "2026-12-03T02:45:01+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdH59DXiLgQhFuo5hCqv'}",
+  "ai_last_error": "Anthropic 호출 실패: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChdKFNQJPT5SUaooqUU9L'}",
   "consecutive_failure_days": 73
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1325.3,
-    "change": 1.32,
-    "change_pct": 0.1,
+    "value": 1325.67,
+    "change": 1.69,
+    "change_pct": 0.13,
     "trend": "down",
     "trend_label": "하락세",
     "series": [
@@ -141,7 +141,7 @@
      1343.53,
      1331.47,
      1323.98,
-     1325.3
+     1325.67
     ]
    }
   ],
@@ -267,6 +267,14 @@
    "watchlist_hits": []
   },
   {
+   "title": "개인은 인버스·외국인은 레버리지…증시 반등에 엇갈린 투자",
+   "url": "http://www.kjdaily.com/article.php?aid=1796225290694122276",
+   "published": "2026-12-03 00:30",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
    "title": "삼성전기 주가 5%대 상승…장중 103만원선 넘어서",
    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=632722",
    "published": "2026-12-03 00:30",
@@ -277,14 +285,6 @@
   {
    "title": "코스피200 ETF 거래대금 6조원대…인버스 비중 확대",
    "url": "http://www.kjdaily.com/article.php?aid=1796225268694152276",
-   "published": "2026-12-03 00:30",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "개인은 인버스·외국인은 레버리지…증시 반등에 엇갈린 투자",
-   "url": "http://www.kjdaily.com/article.php?aid=1796225290694122276",
    "published": "2026-12-03 00:30",
    "topic": "증시",
    "ticker_prices": [],
