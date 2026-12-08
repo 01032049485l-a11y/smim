@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1208",
  "issue_no": 83,
- "published_at": "2026-12-08T16:25:52+09:00",
+ "published_at": "2026-12-08T16:50:59+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChortQQGxNBPSdcGyYCFX, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChotoVXSnq3fXa5ucim7T, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 74
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1319.99,
-    "change": 4.08,
-    "change_pct": 0.31,
+    "value": 1321.48,
+    "change": 5.57,
+    "change_pct": 0.42,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -141,7 +141,7 @@
      1325.58,
      1316.39,
      1315.91,
-     1319.99
+     1321.48
     ]
    }
   ]
@@ -152,18 +152,210 @@
  "rejected": [],
  "newsroom": [
   {
-   "title": "코스피, 장중 5100선까지 밀렸다 2% 반등…비반도체 순환매에 5300선 회복",
-   "url": "https://www.goodkyung.com/news/articleView.html?idxno=294317",
-   "published": "2026-12-08 16:24",
+   "title": "증권사 SNS에 “꿈꾸던 평단이 되었나요”…“웃을 일 아냐” 비판",
+   "url": "https://www.segye.com/newsView/20261208515094?OutUrl=naver",
+   "published": "2026-12-08 16:49",
    "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "코스피, 외인 1조 매도에도 2% 반등...5300선 회복 [마감시황]",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2028530",
-   "published": "2026-12-08 16:24",
+   "title": "테슬라와 합병 불발된 스페이스X, AI 자금 조달에 비상 걸려",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126447",
+   "published": "2026-12-08 16:48",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피, 5,300선 탈환…코스닥도 3%대 상승",
+   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261208164529d39",
+   "published": "2026-12-08 16:46",
    "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[증시in&put]코스피, 기관·기타법인 '사자'에 2% 반등···5300선 회복",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=269272",
+   "published": "2026-12-08 16:46",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "중수청, ‘국고채 입찰 담합’ 사건 본격 수사…첫 고발인 조사",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03732646645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-12-08 16:46",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피, 장 초반 2% 급락 딛고 5328선 마감…기타법인 9142억 매수",
+   "url": "https://thetracker.co.kr/View.aspx?No=4348916",
+   "published": "2026-12-08 16:44",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[더밸류 브리핑] 오늘의 신한금융 소식...신한금융지주·신한자산운용",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204156",
+   "published": "2026-12-08 16:44",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[중국증시 마감] 금값 뛰고 C919 날개 달았다…기술·원자재주로 매수세",
+   "url": "https://www.newspim.com/news/view/20261208001028",
+   "published": "2026-12-08 16:43",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "메리츠증권 \"삼성전기·LG이노텍, AI·폴더블이 살린다…2027년 IT부품주...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512180",
+   "published": "2026-12-08 16:42",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼전닉스, 3거래일 만에 상승... 삼전 0.8%, 하이닉스 2.9% 강세",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889993",
+   "published": "2026-12-08 16:42",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[은행브리핑] 우리은행,'우리 W 세미나' 개최 외",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645278",
+   "published": "2026-12-08 16:42",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[증시 인사이트] 국내증시 전약후강…극심한 변동성 장세 계속되나",
+   "url": "https://biz.sbs.co.kr/article_hub/20000351513?division=NAVER",
+   "published": "2026-12-08 16:41",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "‘전약후강’ 코스피, 2% 반등 5300선 마감…반도체 ‘선방’·LG엔솔 8%...",
+   "url": "https://biz.heraldcorp.com/article/10962957?ref=naver",
+   "published": "2026-12-08 16:41",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[바이오 마감 브리핑]제약주 동반 상승…엔젠바이오 상·코오롱티슈진 ...",
+   "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70853",
+   "published": "2026-12-08 16:40",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피, 2% 반등, 5,328 마감…'삼전닉스' 3거래일 만에 상승",
+   "url": "https://www.tjb.co.kr/news05/bodo/view/id/107037",
+   "published": "2026-12-08 16:38",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼성전자 0.81%·SK하이닉스 2.92% 주가 상승 마감",
+   "url": "http://www.kjdaily.com/article.php?aid=1796715415694824276",
+   "published": "2026-12-08 16:38",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피, -2% 출발 +2% 마감..저PBR주 강세",
+   "url": "https://www.smarttoday.co.kr/ko-kr/articles/114433",
+   "published": "2026-12-08 16:38",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "손보사 새 성장엔진 ‘퇴직연금’...KB·메리츠 존재감 키웠다",
+   "url": "https://www.ekn.kr/web/view.php?key=20261208024309966",
+   "published": "2026-12-08 16:36",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[이슈분석] 투자상품 판매 관행 대수술…은행권 '실적 중심 영업' 바뀌...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512108",
+   "published": "2026-12-08 16:36",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883285&plink=ORI&cooper=NAVER",
+   "published": "2026-12-08 16:35",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "메리츠증권 \"글로벌 제약사 특허 절벽 시작…한미약품 신약 기술수출 기...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512178",
+   "published": "2026-12-08 16:32",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 5328.41 상승 마감…\"연말 코스피 5,500선 회복할 듯\"",
+   "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83052",
+   "published": "2026-12-08 16:32",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "실리콘 고부가화에 반도체 소재까지…정재훈 KCC 대표, 연임 청신호",
+   "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51926",
+   "published": "2026-12-08 16:32",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "엠디엠의 수상한 자금 흐름···현금 마르는 모회사, 몸집 키우는 딸 회...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=161802",
+   "published": "2026-12-08 16:32",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스닥 '껑충'...에코프로·주성엔지니어링·현대무벡스 '질주'",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173879",
+   "published": "2026-12-08 16:30",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피, 2% 상승한 5320선 마감···반도체 반등·비반도체 순환매",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=645261",
+   "published": "2026-12-08 16:27",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -171,15 +363,7 @@
    "title": "코스피, 하락 출발 딛고 2% 반등···5328 마감, 코스닥 3% 급등",
    "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94140",
    "published": "2026-12-08 16:24",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피 하락세 끊어냈지만…외인 순매도 지속·거래대금 '바닥'",
-   "url": "https://www.yna.co.kr/view/AKR20261208146600008?input=1195m",
-   "published": "2026-12-08 16:23",
-   "topic": "반도체",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -187,39 +371,7 @@
    "title": "(마감시황) 코스피, 장 초 하락 딛고 2% 반등…코스닥도 3%대 강세",
    "url": "https://www.news2day.co.kr/article/20261208500248",
    "published": "2026-12-08 16:22",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "'하락 출발' 코스피, 2% 오르며 5300선 회복",
-   "url": "https://www.mediapen.com/news/view/1143343",
-   "published": "2026-12-08 16:22",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 외인 1조 매도 뚫고 5,328선 반등…기관·기타법인 순매수가 견...",
-   "url": "https://www.globalepic.co.kr/view.php?ud=202612081616268507cc35ccc5c_29",
-   "published": "2026-12-08 16:22",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 장 초반 2%대 하락 딛고 '5300선 회복'…코스닥 3.15%↑",
-   "url": "http://www.newsprime.co.kr/news/article.html?no=758287",
-   "published": "2026-12-08 16:22",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[마감시황] 3거래일 만에 반등한 증시, 코스피·코스닥 동반 급등 마감",
-   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569744",
-   "published": "2026-12-08 16:20",
-   "topic": "증시",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -227,70 +379,6 @@
    "title": "코스피, 3거래일 만에 반등… 외국인 1조원 순매도에도 5300선 회복",
    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733033",
    "published": "2026-12-08 16:20",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 장 초반 약세 딛고 2% 급반등 5300선 탈환…코스닥 3%대↑",
-   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081557196760487",
-   "published": "2026-12-08 16:20",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "메리츠증권 \"DB손해보험·삼성화재 실적 개선 기대…내년 보험주 투자 ...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512169",
-   "published": "2026-12-08 16:20",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "교보증권 \"FOMC 경계감 속 안전자산 선호⋯ 국내 채권시장 강보합 예상...",
-   "url": "https://www.asiatime.co.kr/article/20261208500362",
-   "published": "2026-12-08 16:20",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[이브닝컷] 아침엔 급락, 퇴근길엔 반등···시선은 FOMC·브로드컴",
-   "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262080",
-   "published": "2026-12-08 16:18",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[단독]코스닥 '시총미달 상폐' 개정안 원안 의결…'기술특례 5년 유예' ...",
-   "url": "https://www.fnnews.com/news/202612081526282023",
-   "published": "2026-12-08 16:17",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "중수청, '1.6조 과징금' 국고채 입찰 담합 사건 고발인 조사",
-   "url": "https://www.news1.kr/society/court-prosecution/6380038",
-   "published": "2026-12-08 16:17",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "AI 우려 딛고, 코스피 '급등'...LG계열 · 롯데지주 '활짝'",
-   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173878",
-   "published": "2026-12-08 16:16",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 장중 하락 딛고 2% 올라 5300선 회복...코스닥 3%대 급등",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512147",
-   "published": "2026-12-08 16:16",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -304,10 +392,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "AI 투자 전망 흔들려도 HBM은 버팀목…삼성전자·SK하이닉스 반등 이어갈...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512167",
+   "title": "AI 우려 딛고, 코스피 '급등'...LG계열 · 롯데지주 '활짝'",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173878",
    "published": "2026-12-08 16:16",
-   "topic": "금융",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -316,14 +404,6 @@
    "url": "https://m.skyedaily.com/news_view.html?ID=315935",
    "published": "2026-12-08 16:14",
    "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "외인 공백 채운 '자사주'⋯코스피 2% 반등 '5320선' 마감",
-   "url": "http://www.inews24.com/view/2035195",
-   "published": "2026-12-08 16:13",
-   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -360,16 +440,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "[8일 금시세] 국내 금값 60만5250원…국제 금시세는 하락",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296551",
+   "title": "고점 찍고 내려온 원·달러 환율…1200원대 진입 가시권",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081437047790448",
    "published": "2026-12-08 16:02",
    "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "고점 찍고 내려온 원·달러 환율…1200원대 진입 가시권",
-   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081437047790448",
+   "title": "[8일 금시세] 국내 금값 60만5250원…국제 금시세는 하락",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296551",
    "published": "2026-12-08 16:02",
    "topic": "환율·거시",
    "ticker_prices": [],
@@ -388,86 +468,6 @@
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512153",
    "published": "2026-12-08 15:56",
    "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "반도체가 끌어내린 환율…원화값 2년여 만에 최고",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=330501",
-   "published": "2026-12-08 15:54",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[특징주] LG에너지솔루션, 사이버 공격 충격 딛고 7.95% 반등…공장 복구...",
-   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9335",
-   "published": "2026-12-08 15:48",
-   "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "‘합병 프리미엄’ 증발한 테슬라⋯로봇·AI로 194배 몸값 증명해야",
-   "url": "https://www.etoday.co.kr/news/view/2658344",
-   "published": "2026-12-08 15:38",
-   "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "부자들의 돈은 어디로 움직였나…예금에서 주식으로, 다시 현금으로 [한...",
-   "url": "http://www.dailypop.kr/news/articleView.html?idxno=105462",
-   "published": "2026-12-08 15:16",
-   "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "2차전지株 동반 '강세'…글로벌 전기차 배터리 양극재 수요 확대 기대감...",
-   "url": "https://www.fnnews.com/news/202612081458089597",
-   "published": "2026-12-08 15:06",
-   "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "2차전지 전고체 관련주 일제히 강세…이수스페셜티케미컬·레이크머티리...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634432",
-   "published": "2026-12-08 14:58",
-   "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[특징주] 이수스페셜티케미컬, 2차전지 테마 매수세 유입에 급등...황화...",
-   "url": "https://www.widedaily.com/news/articleView.html?idxno=305954",
-   "published": "2026-12-08 14:56",
-   "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "삼기에너지솔루션즈, K-DEX에 APU 완제품 전시...주가도 4%대 강세",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512094",
-   "published": "2026-12-08 14:34",
-   "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "2차전지株 동반 급등…증권가 “실적 저점 통과·ESS 모멘텀 기대”",
-   "url": "https://www.g-enews.com/view.php?ud=202612081327054013923c501012_1",
-   "published": "2026-12-08 14:02",
-   "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "전극부터 검사장비까지 매수세… 2차전지 장비주 상승랠리 확산",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512047",
-   "published": "2026-12-08 13:20",
-   "topic": "2차전지",
    "ticker_prices": [],
    "watchlist_hits": []
   }
