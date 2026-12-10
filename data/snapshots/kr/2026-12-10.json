@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1210",
  "issue_no": 85,
- "published_at": "2026-12-10T19:10:02+09:00",
+ "published_at": "2026-12-10T19:41:45+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chss2N7r3rJqGJZo9assS, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsuSbSwRdvEHs7LuPHUg, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 76
  },
  "models": {
@@ -106,8 +106,8 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1321.37,
-    "change": 4.11,
+    "value": 1321.36,
+    "change": 4.1,
     "change_pct": 0.31,
     "trend": "flat",
     "trend_label": "보합권",
@@ -141,7 +141,7 @@
      1315.91,
      1311.71,
      1317.26,
-     1321.37
+     1321.36
     ]
    }
   ]
@@ -152,17 +152,97 @@
  "rejected": [],
  "newsroom": [
   {
-   "title": "반도체 웃고 증권가 울었다…3분기 금융·보험업 역성장",
-   "url": "https://www.pennmike.com/news/articleView.html?idxno=134056",
-   "published": "2026-12-10 19:06",
+   "title": "화이자 계약 해지 통보한 디앤디파마텍…한미약품·올릭스와 MASH 경쟁 ...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513156",
+   "published": "2026-12-10 19:40",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "뉴욕증시 프리마켓 약세…미 연준 추가 긴축 전망에 투자심리 위축",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851148",
+   "published": "2026-12-10 19:34",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "대만 TSMC 11월 매출 63.5% 급증",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=04414886645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "published": "2026-12-10 19:05",
+   "title": "TSMC, 11월 수익 63% 점프...AI 수요에 환호",
+   "url": "http://coinreaders.com/277736",
+   "published": "2026-12-10 19:32",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[마감시황] 코스피, 美 반도체주 강세에 5351.09 마감…외국인 5거래일 ...",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750460",
+   "published": "2026-12-10 19:30",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[금융권 소식] KB금융ㆍ하나은행ㆍ우리자산신탁(12.10)",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805253",
+   "published": "2026-12-10 19:30",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[亞증시-종합] 반도체주 강세에 대부분 상승…홍콩은 혼조",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449054",
+   "published": "2026-12-10 19:26",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "4억 대출 땐 월 217만 원(30년 만기 원리금) 상환…주담대 금리 7%대 올수...",
+   "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261211.22010003691",
+   "published": "2026-12-10 19:23",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "GPUaaS부터 로봇 관제까지…현대오토에버 사업 판 바뀐다",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513149",
+   "published": "2026-12-10 19:22",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 5351 마감…반도체 강세에 5300선 회복",
+   "url": "https://www.kbmaeil.com/article/20261210500732",
+   "published": "2026-12-10 19:18",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "영업이익률 33% 찍은 씨피시스템…2027년 실적 더 커진다",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513146",
+   "published": "2026-12-10 19:16",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[월가 영수증] 브로드컴 주가, AI 매출 168조 상향…마진은 깎인다",
+   "url": "http://coinreaders.com/277732",
+   "published": "2026-12-10 19:10",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "반도체 웃고 증권가 울었다…3분기 금융·보험업 역성장",
+   "url": "https://www.pennmike.com/news/articleView.html?idxno=134056",
+   "published": "2026-12-10 19:06",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -184,14 +264,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "\"3억 투자금 날리고 사흘간 울었다\"…'삼전닉스' 손절 말린 이유",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=04388646645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "published": "2026-12-10 18:59",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[베트남 증시] 美 연준 추가 긴축 예고에 보합…철강주 HSG 자사주 매입...",
    "url": "https://www.newspim.com/news/view/20261210001338",
    "published": "2026-12-10 18:59",
@@ -208,18 +280,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "삼성전자 CES 2027서 휴머노이드 공개 전망…iM증권 최선호 '에스피지'",
-   "url": "https://www.asiatime.co.kr/article/20261210500428",
-   "published": "2026-12-10 18:54",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "교보증권 \"국내 채권시장 강보합\"…워시 완화 발언에 美국채 강세 연동",
    "url": "https://www.asiatime.co.kr/article/20261210500426",
    "published": "2026-12-10 18:54",
-   "topic": "반도체",
+   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -228,22 +292,6 @@
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449039",
    "published": "2026-12-10 18:46",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[fn광장] '국민소득 4만5000달러'의 그늘",
-   "url": "https://www.fnnews.com/news/202612101838472378",
-   "published": "2026-12-10 18:39",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449035",
-   "published": "2026-12-10 18:36",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -280,14 +328,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "“여유자금 맡기세요”…은행권 파킹통장 고금리 경쟁",
-   "url": "http://www.jndn.com/article.php?aid=1796894565444764095",
-   "published": "2026-12-10 18:26",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "국고채 금리 대체로 상승…美 금리 인상·국내 증시 강세 영향",
    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635251",
    "published": "2026-12-10 18:24",
@@ -312,50 +352,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
-   "url": "https://www.hankyung.com/article/2026121028421",
-   "published": "2026-12-10 18:12",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "연준 추가 긴축 예고에도 원·달러 환율 1.3원 상승…코스피 5300선 회복",
    "url": "https://www.betanews.net/article/view/beta202612100146",
    "published": "2026-12-10 18:10",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "'美 반도체 훈풍' 삼전·닉스가 끌었다…코스피 5300선 안착",
-   "url": "https://biz.sbs.co.kr/article_hub/20000352051?division=NAVER",
-   "published": "2026-12-10 18:08",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "“오늘 증시 왜 괜찮죠?” 어리둥절…조용히 지나간 ‘네 마녀의 날’",
-   "url": "https://www.mk.co.kr/article/12231320",
-   "published": "2026-12-10 18:04",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "긴축 고삐 조인 美 연준… 한국은행 '깊어가는 고민'",
-   "url": "https://www.sisaweek.com/news/articleView.html?idxno=239460",
-   "published": "2026-12-10 18:02",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[사설]美 고금리 본격화… 韓 '외화내빈 경제' 악화 대비해야",
-   "url": "https://www.sidae.com/article/2026121017043626426",
-   "published": "2026-12-10 18:00",
-   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -387,22 +387,6 @@
    "title": "코스피 1.7% 상승 마감…반도체주 강세에 5,350선 회복",
    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=405806",
    "published": "2026-12-10 17:20",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "'네 마녀의 날' 피해 간 코스피…1.71% 올라 5350선 회복",
-   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102997",
-   "published": "2026-12-10 17:08",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "삼성전자 2.47%·SK하이닉스 3.17% 주가 상승 마감",
-   "url": "http://www.kjdaily.com/article.php?aid=1796889714695078276",
-   "published": "2026-12-10 17:04",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -468,6 +452,22 @@
    "url": "https://www.widedaily.com/news/articleView.html?idxno=306093",
    "published": "2026-12-10 13:22",
    "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼성전자 이재용 회장, 미래 성장동력 키운다...中 매체도 '촉각'",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173938",
+   "published": "2026-12-10 12:20",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2차전지 전고체 관련주 혼조세…삼성전기·삼성SDI·한농화성 상승 커브",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635133",
+   "published": "2026-12-10 11:54",
+   "topic": "2차전지",
    "ticker_prices": [],
    "watchlist_hits": []
   }
