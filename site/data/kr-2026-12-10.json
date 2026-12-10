@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1210",
  "issue_no": 85,
- "published_at": "2026-12-10T17:59:12+09:00",
+ "published_at": "2026-12-10T18:17:28+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chsmd2L157PQLCY9JfTEn, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chso1rYtREXnPtoZ1Ds43, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 76
  },
  "models": {
@@ -106,8 +106,8 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1320.88,
-    "change": 3.62,
+    "value": 1320.78,
+    "change": 3.52,
     "change_pct": 0.27,
     "trend": "flat",
     "trend_label": "보합권",
@@ -141,7 +141,7 @@
      1315.91,
      1311.71,
      1317.26,
-     1320.88
+     1320.78
     ]
    }
   ]
@@ -152,16 +152,120 @@
  "rejected": [],
  "newsroom": [
   {
-   "title": "코스피, 대내외 변수 넘었다...1%대 상승 속 5350선 마감",
-   "url": "https://futurechosun.com/?p=169316",
-   "published": "2026-12-10 17:56",
+   "title": "반도체 장밋빛에 너도나도 성장률 전망 상향…주가는 따로?",
+   "url": "https://biz.sbs.co.kr/article_hub/20000352054?division=NAVER",
+   "published": "2026-12-10 18:14",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "[도쿄증시-마감] FOMC 소화하며 상승…닛케이 장중 한때 6만선 회복",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449027",
+   "title": "美 두 번 올린다는데…'고물가·고성장' 한은 내년 금리 전망은?",
+   "url": "https://biz.sbs.co.kr/article_hub/20000352052?division=NAVER",
+   "published": "2026-12-10 18:12",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
+   "url": "https://www.hankyung.com/article/2026121028421",
+   "published": "2026-12-10 18:12",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "연준 추가 긴축 예고에도 원·달러 환율 1.3원 상승…코스피 5300선 회복",
+   "url": "https://www.betanews.net/article/view/beta202612100146",
+   "published": "2026-12-10 18:10",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "美 국민 71% \"트럼프의 젠슨 황 복귀 개입 부적절\"…CEO 복귀 지지는 14%...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=94901",
+   "published": "2026-12-10 18:10",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "'美 반도체 훈풍' 삼전·닉스가 끌었다…코스피 5300선 안착",
+   "url": "https://biz.sbs.co.kr/article_hub/20000352051?division=NAVER",
+   "published": "2026-12-10 18:08",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "“오늘 증시 왜 괜찮죠?” 어리둥절…조용히 지나간 ‘네 마녀의 날’",
+   "url": "https://www.mk.co.kr/article/12231320",
+   "published": "2026-12-10 18:04",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "최태원 \"반도체 빼면 韓 성장률 2%\"…이익 94% 쏠린 SK 자화상",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003105",
+   "published": "2026-12-10 18:04",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "美 금리 4.25%로 인상…충청경제 '찬물'",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198833",
+   "published": "2026-12-10 18:04",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "긴축 고삐 조인 美 연준… 한국은행 '깊어가는 고민'",
+   "url": "https://www.sisaweek.com/news/articleView.html?idxno=239460",
+   "published": "2026-12-10 18:02",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "‘세수풍년’ 10월까지 102조원 더 걷혀…1등공신 법인세, 2등은?",
+   "url": "https://biz.heraldcorp.com/article/10965899?ref=naver",
+   "published": "2026-12-10 18:00",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "비행기 탄 조원태, 호반 겨냥해 \"실적 보면 누가, 어떤 건지 알 것\"",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680969",
+   "published": "2026-12-10 18:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "조원태 한진그룹 회장 “대한항공은 준비된 사람, 호반은 꿈꾸는 사람에...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050297.html",
+   "published": "2026-12-10 18:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[사설]美 고금리 본격화… 韓 '외화내빈 경제' 악화 대비해야",
+   "url": "https://www.sidae.com/article/2026121017043626426",
+   "published": "2026-12-10 18:00",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피, 대내외 변수 넘었다...1%대 상승 속 5350선 마감",
+   "url": "https://futurechosun.com/?p=169316",
    "published": "2026-12-10 17:56",
    "topic": "반도체",
    "ticker_prices": [],
@@ -176,6 +280,14 @@
    "watchlist_hits": []
   },
   {
+   "title": "[도쿄증시-마감] FOMC 소화하며 상승…닛케이 장중 한때 6만선 회복",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449027",
+   "published": "2026-12-10 17:56",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
    "title": "‘인플레와 전쟁’ 美, 금리 또 인상… 글로벌 긴축 움직임 확산",
    "url": "https://www.segye.com/newsView/20261210516233?OutUrl=naver",
    "published": "2026-12-10 17:56",
@@ -184,65 +296,9 @@
    "watchlist_hits": []
   },
   {
-   "title": "경제부총리 이형일 \"미 연준 내년 기준금리 추가 인상 시사, 증안펀드 ...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454230",
-   "published": "2026-12-10 17:50",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "엔비디아, 거액 벌금 가능성…젠슨 황 사태 ‘재무 리스크’로 번지나",
-   "url": "https://www.sedaily.com/article/20125339?ref=naver",
-   "published": "2026-12-10 17:50",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\"",
-   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977694&call_from=naver_news",
-   "published": "2026-12-10 17:47",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[마감 시황] 코스피, 전날 대비 1.71% 오른 5,351.09 마감…코스닥도 733...",
    "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283448",
    "published": "2026-12-10 17:46",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[기획] 삼성·메리츠증권, 리테일에 갈린 발행어음 전략",
-   "url": "https://www.tleaves.co.kr/news/articleView.html?idxno=10270",
-   "published": "2026-12-10 17:46",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "2년간 묶여 있던 족쇄 풀렸다…하루 만에 '11% 급등'",
-   "url": "https://www.hankyung.com/article/2026121027291",
-   "published": "2026-12-10 17:45",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-   "url": "https://www.hankyung.com/article/2026121027131",
-   "published": "2026-12-10 17:42",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[증시 인싸잇] 美 반도체 훈풍에 코스피 반등... 장 중 5440 돌파",
-   "url": "https://www.mediawatch.kr/news/article.html?no=262100",
-   "published": "2026-12-10 17:40",
    "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -264,10 +320,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "美 금리 인상에…정부 \"증안펀드 가동 준비·취약차주 채무조정 확대\"",
-   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890318",
+   "title": "[증시 인싸잇] 美 반도체 훈풍에 코스피 반등... 장 중 5440 돌파",
+   "url": "https://www.mediawatch.kr/news/article.html?no=262100",
    "published": "2026-12-10 17:40",
-   "topic": "금융",
+   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -288,14 +344,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "'FOMC 파도' 넘었지만 … 美물가·외국인 귀환은 숙제",
-   "url": "https://www.mk.co.kr/article/12231270",
-   "published": "2026-12-10 17:38",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "韓·美 금리차 다시 1%p로 확대...한은, 내년 추가 인상 가능성에 무게",
    "url": "https://www.thepublic.kr/news/articleView.html?idxno=330923",
    "published": "2026-12-10 17:36",
@@ -304,42 +352,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "美 긴축 불확실성 완화·반도체주 강세…코스피 5300선 회복",
-   "url": "https://news.mtn.co.kr/article/2026121015500087206",
-   "published": "2026-12-10 17:34",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 반도체株 강세에 5,350선 '회복'…원·달러 환율은 소폭 상승",
-   "url": "https://www.youthdaily.co.kr/news/article.html?no=231064",
-   "published": "2026-12-10 17:32",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[증시 오늘] 코스피 1.71% 올라 5350선 마감",
    "url": "https://www.bigtanews.co.kr/article/view/big202612100021",
    "published": "2026-12-10 17:28",
    "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 美 반도체 강세에 1.7% 올라 5351 마감…삼전·닉스 3%대 상승",
-   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126613",
-   "published": "2026-12-10 17:24",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "한미 금리차 다시 1%p…한은의 깊어지는 긴축 딜레마",
-   "url": "https://www.dailian.co.kr/news/view/1725730/?sc=Naver",
-   "published": "2026-12-10 17:24",
-   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -451,22 +467,6 @@
    "title": "삼성전자 이재용 회장, 미래 성장동력 키운다...中 매체도 '촉각'",
    "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173938",
    "published": "2026-12-10 12:20",
-   "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "2차전지 전고체 관련주 혼조세…삼성전기·삼성SDI·한농화성 상승 커브",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635133",
-   "published": "2026-12-10 11:54",
-   "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "중국서 차 안 팔린다더니…5년 만에 '5배' 폭증한 숫자",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100028&t=NN",
-   "published": "2026-12-10 11:07",
    "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
