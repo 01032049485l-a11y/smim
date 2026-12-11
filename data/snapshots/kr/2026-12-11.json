@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1211",
  "issue_no": 86,
- "published_at": "2026-12-11T19:32:00+09:00",
+ "published_at": "2026-12-11T19:50:15+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChunWPf57ZBMFV2iZtbcs, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chuou9PqivYhe47Pi7qsE, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 77
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1324.81,
-    "change": 7.71,
-    "change_pct": 0.59,
+    "value": 1323.87,
+    "change": 6.77,
+    "change_pct": 0.51,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -141,7 +141,7 @@
      1311.71,
      1317.26,
      1317.1,
-     1324.81
+     1323.87
     ]
    }
   ]
@@ -151,6 +151,38 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "[더나은미래 경제브리핑] 최태원 “앞으로도 AI 반도체 수요 이상 없을...",
+   "url": "https://futurechosun.com/?p=169464",
+   "published": "2026-12-11 19:42",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"이미 왔다\" 머스크도 경고…'자금난 공포' 한국 직격탄",
+   "url": "https://news.jtbc.co.kr/article/NB12332593?influxDiv=NAVER",
+   "published": "2026-12-11 19:38",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 5% 급락 '검은 금요일'…원·달러 환율 1327.7원으로 상승",
+   "url": "https://www.betanews.net/article/view/beta202612110134",
+   "published": "2026-12-11 19:34",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[기획] 개인 채권투자 확대…은행채·특수채 선호",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669877",
+   "published": "2026-12-11 19:34",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "美 추가 긴축 신호에 엔화 가치 4개월 만 최저...日당국 \"필요시 주저없...",
    "url": "https://www.betanews.net/article/view/beta202612110137",
@@ -288,16 +320,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "또다시 '검은 금요일'...코스피 5.36% 폭락, 외국인 약 2조7000억원 순매...",
-   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196213",
+   "title": "'검은 금요일' 코스피 5.36% 급락…5,064선까지 밀려",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=888993",
    "published": "2026-12-11 18:20",
    "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "'검은 금요일' 코스피 5.36% 급락…5,064선까지 밀려",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=888993",
+   "title": "또다시 '검은 금요일'...코스피 5.36% 폭락, 외국인 약 2조7000억원 순매...",
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196213",
    "published": "2026-12-11 18:20",
    "topic": "증시",
    "ticker_prices": [],
@@ -307,22 +339,6 @@
    "title": "최태원이 금리 전망 묻자…한은 총재 \"집무실에 호미 뒀다\"",
    "url": "https://www.dailian.co.kr/news/view/1726488/?sc=Naver",
    "published": "2026-12-11 18:19",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[코인 시황] 비트코인, 4만6000달러대로 후퇴…AI發 투매에 지갑 보안 우...",
-   "url": "https://www.newspim.com/news/view/20261211001017",
-   "published": "2026-12-11 18:17",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "원·달러 환율 6.5원 오른 1327.7원…장중 1335원 돌파",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635574",
-   "published": "2026-12-11 18:16",
    "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -348,30 +364,6 @@
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513539",
    "published": "2026-12-11 18:10",
    "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "AI 자금난 쇼크…'검은 금요일' 5천피 또 위태",
-   "url": "https://biz.sbs.co.kr/article_hub/20000352317?division=NAVER",
-   "published": "2026-12-11 18:09",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락",
-   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467365",
-   "published": "2026-12-11 18:08",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "AI투자 불안에 또 '검은 금요일'…코스피 5,000선 턱걸이",
-   "url": "https://www.ikbc.co.kr/article/view/kbc202612110065",
-   "published": "2026-12-11 18:07",
-   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -467,6 +459,14 @@
    "title": "[코스닥 외국인] 에코프로비엠·에코프로 집중 매수…2차전지 반등 기대...",
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513040",
    "published": "2026-12-10 16:08",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2차전지 전고체 관련주 혼조세…삼성전기·삼성SDI·한농화성 상승 커브",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635133",
+   "published": "2026-12-10 11:54",
    "topic": "2차전지",
    "ticker_prices": [],
    "watchlist_hits": []
