@@ -2,15 +2,15 @@
  "date": "2026-12-11",
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1211",
- "issue_no": 85,
- "published_at": "2026-12-11T19:07:28+09:00",
+ "issue_no": 86,
+ "published_at": "2026-12-11T19:32:00+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChukdtdoydngVpyJzfFk4, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChunWPf57ZBMFV2iZtbcs, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 77
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1323.58,
-    "change": 6.48,
-    "change_pct": 0.49,
+    "value": 1324.81,
+    "change": 7.71,
+    "change_pct": 0.59,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -141,7 +141,7 @@
      1311.71,
      1317.26,
      1317.1,
-     1323.58
+     1324.81
     ]
    }
   ]
@@ -151,6 +151,86 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "美 추가 긴축 신호에 엔화 가치 4개월 만 최저...日당국 \"필요시 주저없...",
+   "url": "https://www.betanews.net/article/view/beta202612110137",
+   "published": "2026-12-11 19:26",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260",
+   "published": "2026-12-11 19:24",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "뉴욕증시 프리뷰, AI 자금 조달 우려·연준 추가 긴축 전망에 선물 일제...",
+   "url": "https://www.newspim.com/news/view/20261211001067",
+   "published": "2026-12-11 19:22",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[올댓차이나] 홍콩 증시, 뉴욕 증시 급락 여파로 하락 마감…H주 0.11%↓",
+   "url": "https://www.newsis.com/view/NISX20261211_0003906105",
+   "published": "2026-12-11 19:19",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 팔고 삼성에스디에스·대덕전...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513549",
+   "published": "2026-12-11 19:18",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513548",
+   "published": "2026-12-11 19:14",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[마켓인]북클로징에도 회사채로 몰린 돈…연초효과 앞당긴 크레딧 강세",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03991766645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-12-11 19:14",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736626&ref=A",
+   "published": "2026-12-11 19:13",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[주간 코스닥 기관] 대한광통신 큐리언트 스피어 제이에스링크 쓸어 담...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513547",
+   "published": "2026-12-11 19:12",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[주간 코스닥 외국인] 알테오젠·하나마이크론 집중 매수…대한광통신...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513546",
+   "published": "2026-12-11 19:10",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각",
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449259",
@@ -176,50 +256,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "AI 자금난 · 미 긴축 우려에 코스피 급락...매도 사이드카 발동",
-   "url": "https://www.ytn.co.kr/_ln/0102_202612111837511658",
-   "published": "2026-12-11 18:37",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "한 달 새 26% 내려도…서학개미, 엔비디아 1조6000억 저가매수",
-   "url": "https://www.fnnews.com/news/202612111537300881",
-   "published": "2026-12-11 18:36",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[중국증시-마감] 美 AI 자금 우려·반도체 규제 경계에 하락",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449255",
-   "published": "2026-12-11 18:36",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[인사이트] 퇴직연금, 적립에서 운용으로…현대차그룹과 미래에셋증권...",
    "url": "http://www.dailypop.kr/news/articleView.html?idxno=105727",
    "published": "2026-12-11 18:36",
    "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "미래에셋자산운용, TIGER 200커버드콜액티브 첫 분배금 지급",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513545",
-   "published": "2026-12-11 18:34",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "로베코자산운용 \"AI·기술주 줄여도 한국은 비중 확대...방산·조선·전...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513542",
-   "published": "2026-12-11 18:28",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -243,15 +283,7 @@
    "title": "강방천이 아들에게 전한 ‘인생 투자원칙’…“공포스러울 때 다가서라...",
    "url": "https://www.mk.co.kr/article/12232299",
    "published": "2026-12-11 18:21",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "'검은 금요일' 코스피 5.36% 급락…5,064선까지 밀려",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=888993",
-   "published": "2026-12-11 18:20",
-   "topic": "증시",
+   "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -264,10 +296,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "\"금요일마다 왜 이래\"…亞 반도체주, 동반 '폭락'",
-   "url": "http://www.inews24.com/view/2036654",
+   "title": "'검은 금요일' 코스피 5.36% 급락…5,064선까지 밀려",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=888993",
    "published": "2026-12-11 18:20",
-   "topic": "반도체",
+   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -300,14 +332,6 @@
    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635573",
    "published": "2026-12-11 18:14",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "신현송, 최태원 금리 질문에 \"정책 재량 확보했다\"",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503626",
-   "published": "2026-12-11 18:14",
-   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -360,49 +384,9 @@
    "watchlist_hits": []
   },
   {
-   "title": "['클릭' 증시] AI 데이터센터 '돈줄' 경고음...엔비디아도 몸 사린다",
-   "url": "http://www.00news.co.kr/news/articleView.html?idxno=108813",
-   "published": "2026-12-11 18:06",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "엔화 가치 또 떨어지더니…日 재무장관 \"주저 없이 과감한 조치\"",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612110151&t=NN",
-   "published": "2026-12-11 18:06",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[도쿄증시-마감] 미국발 AI 투자 불안에 닛케이 4% 가까이 급락",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449252",
-   "published": "2026-12-11 18:02",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "두달새 22% 뜀박질…'괜히 팔았나' 외국인 쓸어담은 종목",
    "url": "https://www.hankyung.com/article/2026121150951",
    "published": "2026-12-11 18:00",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "계열 떠받치다 꽉찬 지급보증…이마트는 왜 삼성생명까지 걸었나[마켓인...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03873686645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "published": "2026-12-11 17:56",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[인터뷰] 오지수 메타바이오메드 사장 \"M&A보다 독자성장이 주주에 유리...",
-   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425743",
-   "published": "2026-12-11 17:14",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -412,30 +396,6 @@
    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635543",
    "published": "2026-12-11 17:10",
    "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[마감 시황] AI 부채·美 긴축 공포에 덮친 '검은 금요일'…코스피 5.36%...",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283552",
-   "published": "2026-12-11 16:58",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "투자 불안에 돈의 흐름 바뀌었다…통신·음식료 방어주 부각",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513479",
-   "published": "2026-12-11 16:54",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[증시 오늘] 코스피 5.36% 급락…5000선 턱걸이",
-   "url": "https://www.bigtanews.co.kr/article/view/big202612110015",
-   "published": "2026-12-11 16:44",
-   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -468,6 +428,46 @@
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513436",
    "published": "2026-12-11 15:38",
    "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "에코프로 그룹주 동반 하락…에코프로·에코프로비엠 3%대 약세, 반등 변...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635455",
+   "published": "2026-12-11 11:36",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2차전지 전고체 배터리 관련주 혼조…한농화성·삼성SDI 하락, 이수스페...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635445",
+   "published": "2026-12-11 11:20",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "엔컴, 법정관리 행 '일파만파'…소액주주들 투자금 날릴 위기에 패닉",
+   "url": "http://www.nongaek.com/news/articleView.html?idxno=97804",
+   "published": "2026-12-10 16:48",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[코스닥 기관] 리노공업·티엘비·GST 매수…알테오젠·에코프로는 매도",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513043",
+   "published": "2026-12-10 16:14",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[코스닥 외국인] 에코프로비엠·에코프로 집중 매수…2차전지 반등 기대...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513040",
+   "published": "2026-12-10 16:08",
+   "topic": "2차전지",
    "ticker_prices": [],
    "watchlist_hits": []
   }
