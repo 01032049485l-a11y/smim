@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1211",
  "issue_no": 86,
- "published_at": "2026-12-11T20:24:39+09:00",
+ "published_at": "2026-12-11T20:43:32+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChurXH2DQbAcFxf9Qc4mp, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChusxpoDz4E5NCyNbULDZ, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 77
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1323.78,
-    "change": 6.68,
-    "change_pct": 0.51,
+    "value": 1324.08,
+    "change": 6.98,
+    "change_pct": 0.53,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -141,7 +141,7 @@
      1311.71,
      1317.26,
      1317.1,
-     1323.78
+     1324.08
     ]
    }
   ]
@@ -152,7 +152,39 @@
  "rejected": [],
  "newsroom": [
   {
-   "title": "화이자발 악재에 흔들린 디앤디파마텍 … MASH 신약으로 돌파구 찾나",
+   "title": "코스피 전 업종이 하락했다…외국인 투매에 도로 5천피",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889385&plink=ORI&cooper=NAVER",
+   "published": "2026-12-11 20:37",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "데이터센터 공사 중단에 충격…'부채 공포 '현실화하나?",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889384&plink=ORI&cooper=NAVER",
+   "published": "2026-12-11 20:33",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[올댓차이나] 대만 증시, 美 반도체주 약세에 급반락 마감…5.31%↓",
+   "url": "https://www.newsis.com/view/NISX20261211_0003906137",
+   "published": "2026-12-11 20:31",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "로베코자산운용 \"韓 증시 AI만 있는 게 아냐…방산·조선 등 넓혀야\"",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612112023007876179ad43907_18",
+   "published": "2026-12-11 20:30",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "'반년 새 시총 3.5조 증발' 디앤디파마텍, MASH 신약으로 돌파구 찾나",
    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150294.html",
    "published": "2026-12-11 20:22",
    "topic": "바이오",
@@ -184,7 +216,7 @@
    "watchlist_hits": []
   },
   {
-   "title": "\"이삭토스트 2000만뷰 뜨니 이삭엔지니어링 상한가\"…잊을만하면 반복되...",
+   "title": "\"대박 소식 그 회사와 분명 관계 있을 거야\"…개미들 '우르르' 이름값에...",
    "url": "https://view.asiae.co.kr/article/2026121015190884074",
    "published": "2026-12-11 19:57",
    "topic": "증시",
@@ -248,18 +280,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "[올댓차이나] 홍콩 증시, 뉴욕 증시 급락 여파로 하락 마감…H주 0.11%↓",
-   "url": "https://www.newsis.com/view/NISX20261211_0003906105",
-   "published": "2026-12-11 19:19",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 팔고 삼성에스디에스·대덕전...",
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513549",
    "published": "2026-12-11 19:18",
-   "topic": "반도체",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -267,7 +291,7 @@
    "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스...",
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513548",
    "published": "2026-12-11 19:14",
-   "topic": "반도체",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -276,14 +300,6 @@
    "url": "https://www.edaily.co.kr/News/Read?newsId=03991766645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "published": "2026-12-11 19:14",
    "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736626&ref=A",
-   "published": "2026-12-11 19:13",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -328,14 +344,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "[인사이트] 퇴직연금, 적립에서 운용으로…현대차그룹과 미래에셋증권...",
-   "url": "http://www.dailypop.kr/news/articleView.html?idxno=105727",
-   "published": "2026-12-11 18:36",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[HIT알공] 셀루메드, 대표이사 등 배임 혐의 고발 확인",
    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81636",
    "published": "2026-12-11 18:28",
@@ -352,18 +360,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "'검은 금요일' 코스피 5.36% 급락…5,064선까지 밀려",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=888993",
-   "published": "2026-12-11 18:20",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "또다시 '검은 금요일'...코스피 5.36% 폭락, 외국인 약 2조7000억원 순매...",
    "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196213",
    "published": "2026-12-11 18:20",
-   "topic": "환율·거시",
+   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
