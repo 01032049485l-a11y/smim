@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1214",
  "issue_no": 87,
- "published_at": "2026-12-14T18:40:14+09:00",
+ "published_at": "2026-12-14T18:51:46+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1PzDq6zTttZjz4JUttB, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1QsBthGrhXHNcctzjZ4, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 78
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1326.78,
-    "change": 0.87,
-    "change_pct": 0.07,
+    "value": 1326.41,
+    "change": 0.5,
+    "change_pct": 0.04,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -141,7 +141,7 @@
      1317.26,
      1317.1,
      1325.91,
-     1326.78
+     1326.41
     ]
    }
   ]
@@ -151,6 +151,70 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "코스피, 저가매수에 5,131선 반등…코스닥은 3.7% 급등",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=889249",
+   "published": "2026-12-14 18:48",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[마감] 실적은 적자인데…삼성전자 '리벨리온 투자'에 관련주 급등",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893909",
+   "published": "2026-12-14 18:48",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "EU 공급망 재편 본격화…LG엔솔·삼성SDI에 찾아온 기회",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514035",
+   "published": "2026-12-14 18:46",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "“코스피 하락 예고?” 터질 때마다 코스피 ‘-2.8%’ 떨어졌다…‘선행...",
+   "url": "https://biz.heraldcorp.com/article/10968426?ref=naver",
+   "published": "2026-12-14 18:41",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 반등 5,100선 회복...미 AI 기업 실적발표에 촉각",
+   "url": "https://www.ytn.co.kr/_ln/0102_202612141840528204",
+   "published": "2026-12-14 18:40",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "노루홀딩스 주가 3.47% 상승…코스피·코스닥 동반 반등",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636120",
+   "published": "2026-12-14 18:40",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "헝다자동차, 홍콩 증시 상장폐지…시총 99% 증발·직원 7명만 남아",
+   "url": "https://www.g-enews.com/view.php?ud=2026121418255367842bd56fbc3c_1",
+   "published": "2026-12-14 18:40",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[베트남 증시] '바닥권' 유동성에 강보합 마감...은행주엔 대규모 블록...",
+   "url": "https://www.newspim.com/news/view/20261214001292",
+   "published": "2026-12-14 18:40",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "李 \"韓 증시 저평가… 지금 투자가 가장 싸\"",
    "url": "https://www.fnnews.com/news/202612141837348356",
@@ -172,6 +236,14 @@
    "url": "https://futurechosun.com/?p=169630",
    "published": "2026-12-14 18:32",
    "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[이슈콘서트] 한 돈 100만 원 찍었던 금값…지금 안 사면 또 후회할까?",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738132&ref=A",
+   "published": "2026-12-14 18:29",
+   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -232,14 +304,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "CES 온다… 휴머노이드 ETF 한달새 30% 수익률",
-   "url": "https://www.fnnews.com/news/202612141817567558",
-   "published": "2026-12-14 18:18",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"",
    "url": "https://www.goodnews1.com/news/articleView.html?idxno=467440",
    "published": "2026-12-14 18:18",
@@ -248,9 +312,9 @@
    "watchlist_hits": []
   },
   {
-   "title": "[이슈&분석]'엔비디아 쇼크' 한 달...공매도, AI 반도체 10배 더 때렸다",
-   "url": "https://www.ajunews.com/view/20261214140104913",
-   "published": "2026-12-14 18:14",
+   "title": "CES 온다… 휴머노이드 ETF 한달새 30% 수익률",
+   "url": "https://www.fnnews.com/news/202612141817567558",
+   "published": "2026-12-14 18:18",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -288,22 +352,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "[외환-마감] 리스크온·네고 무게에 1,320원 초반대로…5.40원↓",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449503",
-   "published": "2026-12-14 18:08",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피, 저가 매수세에 반등…코스닥 '껑충'",
-   "url": "https://biz.sbs.co.kr/article_hub/20000352697?division=NAVER",
-   "published": "2026-12-14 18:07",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "‘2+1년’ 관례 깬 빈중일 KB캐피탈 대표…‘내실경영’ 시험대",
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005627",
    "published": "2026-12-14 18:06",
@@ -323,23 +371,7 @@
    "title": "[증시 인싸잇] 코스피, 저가 매수에 5100선 회복… 코스닥 3%대 급등",
    "url": "https://www.mediawatch.kr/news/article.html?no=262131",
    "published": "2026-12-14 17:54",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "발행어음 부진한 신한투자證… 정상혁, 은행 연계로 반전 노린다",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005701",
-   "published": "2026-12-14 17:54",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[인도 특징주] \"1100조 원 불어난 印 증시 반등세, 2027년 'AI 반사 이익...",
-   "url": "https://www.newspim.com/news/view/20261214001222",
-   "published": "2026-12-14 17:53",
-   "topic": "금융",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -376,16 +408,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "다카이치 총리 정치적 승리…소비세 2년간 1%로 인하",
-   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55913",
+   "title": "AI 투자 붐 탄 日 제조업…체감경기 35년 만에 최고",
+   "url": "https://www.ajunews.com/view/20261214171715870",
    "published": "2026-12-14 17:32",
    "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "AI 투자 붐 탄 日 제조업…체감경기 35년 만에 최고",
-   "url": "https://www.ajunews.com/view/20261214171715870",
+   "title": "다카이치 총리 정치적 승리…소비세 2년간 1%로 인하",
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55913",
    "published": "2026-12-14 17:32",
    "topic": "환율·거시",
    "ticker_prices": [],
@@ -432,42 +464,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "유가 떨어지자 증시 날았다",
-   "url": "https://magazine.hankyung.com/business/article/202612149112b",
-   "published": "2026-12-14 17:07",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "코스피, 지난주 급락 딛고 반등…5,100선 마감",
    "url": "http://www.yonhapnewstv.co.kr/news/MYH20261214165937zAq",
    "published": "2026-12-14 17:00",
    "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[코스피 지수선물 옵션] 조선·전력기기 웃고 방산주는 혼조… 삼성SDI·...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513957",
-   "published": "2026-12-14 16:40",
-   "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "삼전·닉스 빈자리 채울 차기 주도주는…금융·방산·조선株 주목",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026121416001580057",
-   "published": "2026-12-14 16:30",
-   "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 14일)",
-   "url": "https://www.hankyung.com/article/202612148947i",
-   "published": "2026-12-14 16:19",
-   "topic": "2차전지",
    "ticker_prices": [],
    "watchlist_hits": []
   }
