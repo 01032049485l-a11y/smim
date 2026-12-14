@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1214",
  "issue_no": 87,
- "published_at": "2026-12-14T18:51:46+09:00",
+ "published_at": "2026-12-14T19:08:40+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1QsBthGrhXHNcctzjZ4, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1S9woD9R7ZYA1Gn5yog, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 78
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1326.41,
-    "change": 0.5,
-    "change_pct": 0.04,
+    "value": 1326.83,
+    "change": 0.92,
+    "change_pct": 0.07,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -141,7 +141,7 @@
      1317.26,
      1317.1,
      1325.91,
-     1326.41
+     1326.83
     ]
    }
   ]
@@ -151,6 +151,30 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "(2026 좋은법·좋은정책 대상)정광섭 \"기술만으로 창업 도전…글로벌 강...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1324169&inflow=N",
+   "published": "2026-12-14 19:02",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[베트남 주간 이슈] 美 관세 리스크 끝물? '20% 방어' 기대감…95조 북남...",
+   "url": "https://www.insidevina.com/news/articleView.html?idxno=44752",
+   "published": "2026-12-14 18:58",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "李 “알래스카 LNG, 상업적 합리성 보장돼야 투자 가능”",
+   "url": "https://www.kmib.co.kr/article/20261214501706",
+   "published": "2026-12-14 18:57",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "코스피, 저가매수에 5,131선 반등…코스닥은 3.7% 급등",
    "url": "https://www.gokorea.kr/news/articleView.html?idxno=889249",
@@ -240,7 +264,7 @@
    "watchlist_hits": []
   },
   {
-   "title": "[이슈콘서트] 한 돈 100만 원 찍었던 금값…지금 안 사면 또 후회할까?",
+   "title": "한 돈 100만 원 찍었던 금값…지금 안 사면 또 후회할까? [이슈콘서트]",
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738132&ref=A",
    "published": "2026-12-14 18:29",
    "topic": "금융",
@@ -304,22 +328,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "李대통령 \"한국 주식시장 저평가…지금 투자하는게 가장 싸다\"",
-   "url": "https://www.goodnews1.com/news/articleView.html?idxno=467440",
-   "published": "2026-12-14 18:18",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "CES 온다… 휴머노이드 ETF 한달새 30% 수익률",
-   "url": "https://www.fnnews.com/news/202612141817567558",
-   "published": "2026-12-14 18:18",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "“코스피 팔고 코스닥 담은 외국인”…코스피 1.3%·코스닥 3.7% 상승 마...",
    "url": "https://www.ddaily.co.kr/page/view/2026121416011562101",
    "published": "2026-12-14 18:12",
@@ -355,14 +363,6 @@
    "title": "‘2+1년’ 관례 깬 빈중일 KB캐피탈 대표…‘내실경영’ 시험대",
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005627",
    "published": "2026-12-14 18:06",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[마켓인]200조 미래대응기금 출범…크레딧 시장 새 큰손 되나",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03755606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "published": "2026-12-14 18:04",
    "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
