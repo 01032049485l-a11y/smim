@@ -2,15 +2,15 @@
  "date": "2026-12-14",
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1214",
- "issue_no": 86,
- "published_at": "2026-12-14T17:58:38+09:00",
+ "issue_no": 87,
+ "published_at": "2026-12-14T18:05:13+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1LpESgxENGQFYsHrJj6, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci1MKJYoBqrX4QuhE98QF, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 78
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1324.63,
-    "change": -1.28,
-    "change_pct": -0.1,
+    "value": 1325.67,
+    "change": -0.24,
+    "change_pct": -0.02,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -141,7 +141,7 @@
      1317.26,
      1317.1,
      1325.91,
-     1324.63
+     1325.67
     ]
    }
   ]
@@ -151,6 +151,38 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "[마켓인]200조 미래대응기금 출범…크레딧 시장 새 큰손 되나",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03755606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-12-14 18:04",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "ETF '대규모 물갈이' 예고 [한경 프리미엄9 TODAY]",
+   "url": "https://www.hankyung.com/article/2026121493591",
+   "published": "2026-12-14 18:03",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "李 “북핵 추가 생산 중단도 충분히 협상할 가치 있다”",
+   "url": "https://www.segye.com/newsView/20261214515506?OutUrl=naver",
+   "published": "2026-12-14 18:02",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"AI확산·양자내성암호 전환수요 증가\" 미래에셋 'TIGER 글로벌AI사이버...",
+   "url": "https://www.catchnews.kr/news/articleView.html?idxno=131676",
+   "published": "2026-12-14 17:56",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "[증시 인싸잇] 코스피, 저가 매수에 5100선 회복… 코스닥 3%대 급등",
    "url": "https://www.mediawatch.kr/news/article.html?no=262131",
@@ -184,16 +216,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "이 대통령 “지금이 한국주식 가장 저렴…북핵 중단만으로도 지금 이익...",
-   "url": "https://www.mediapen.com/news/view/1144705",
+   "title": "[도쿄증시-마감] 닛케이, AI·반도체주 강세에 2% 가까이 상승",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449500",
    "published": "2026-12-14 17:50",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "[도쿄증시-마감] 닛케이, AI·반도체주 강세에 2% 가까이 상승",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449500",
+   "title": "이 대통령 “지금이 한국주식 가장 저렴…북핵 중단만으로도 지금 이익...",
+   "url": "https://www.mediapen.com/news/view/1144705",
    "published": "2026-12-14 17:50",
    "topic": "반도체",
    "ticker_prices": [],
@@ -256,22 +288,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "'1만피' 낙관론 접은 증권가··· '실적 기대'에도 눈높이 낮춘 이유는",
-   "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308352",
-   "published": "2026-12-14 17:40",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "美 D램·LNG투자 압박 선긋기 … 李 \"기업, 경제원리 따라 판단\"",
-   "url": "https://www.mk.co.kr/article/12233897",
-   "published": "2026-12-14 17:40",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "검은 금요일' 충격 딛고 코스피 5,130선 회복… 코스닥 3.71% 급등",
    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406901",
    "published": "2026-12-14 17:38",
@@ -304,16 +320,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "다카이치 총리 정치적 승리…소비세 2년간 1%로 인하",
-   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55913",
+   "title": "AI 투자 붐 탄 日 제조업…체감경기 35년 만에 최고",
+   "url": "https://www.ajunews.com/view/20261214171715870",
    "published": "2026-12-14 17:32",
    "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "AI 투자 붐 탄 日 제조업…체감경기 35년 만에 최고",
-   "url": "https://www.ajunews.com/view/20261214171715870",
+   "title": "다카이치 총리 정치적 승리…소비세 2년간 1%로 인하",
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55913",
    "published": "2026-12-14 17:32",
    "topic": "환율·거시",
    "ticker_prices": [],
@@ -452,22 +468,6 @@
    "url": "https://biz.chosun.com/stock/stock_general/2026/12/14/SPIWSH4PTRHODOYOZJXM5ZIVJ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "published": "2026-12-14 15:52",
    "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "전기차 부진 넘을 ESS 수요 회복…리튬 가격 반등에 2차전지 밸류체인 ...",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513890",
-   "published": "2026-12-14 15:28",
-   "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[IT큐레이션] 결제는 QR로 차는 배터리로…중국, 결핍의 경제학으로 판...",
-   "url": "https://www.econovill.com/news/articleView.html?idxno=760750",
-   "published": "2026-12-14 15:28",
-   "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
   }
