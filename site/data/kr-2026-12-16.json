@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1216",
  "issue_no": 89,
- "published_at": "2026-12-16T18:29:12+09:00",
+ "published_at": "2026-12-16T18:37:08+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5AmG2wtGT4kfGyEAPDJ, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5BNLLPGt91ADoHTTSYz, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 80
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1358.18,
-    "change": 34.94,
-    "change_pct": 2.64,
+    "value": 1356.18,
+    "change": 32.94,
+    "change_pct": 2.49,
     "trend": "up",
     "trend_label": "상승세",
     "series": [
@@ -141,7 +141,7 @@
      1325.91,
      1323.32,
      1323.24,
-     1358.18
+     1356.18
     ]
    }
   ]
@@ -151,6 +151,46 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "변동형 주담대 6% 중반…고정형 우위 속 차주들 ‘막막’",
+   "url": "https://www.dailian.co.kr/news/view/1728157/?sc=Naver",
+   "published": "2026-12-16 18:35",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "3분기 기업 영업이익률 18.2%…두 분기 연속 역대 최고",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160173&t=NN",
+   "published": "2026-12-16 18:34",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "SK증권 \"미국 물가 둔화에 금리 인하 기대 커질까…삼성전자·대한항공...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514956",
+   "published": "2026-12-16 18:34",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[중국증시-마감] 미·중 정상회담 속 하락…반도체주 ↓",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449951",
+   "published": "2026-12-16 18:32",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "전북경제인 내년 경제흐름 읽고 미래 준비",
+   "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1060334",
+   "published": "2026-12-16 18:30",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "외인 돌아오나… 코스피 ‘곱버스’·코스닥 ‘레버리지’ 동시 베팅",
    "url": "https://www.fnnews.com/news/202612161826141613",
@@ -168,7 +208,7 @@
    "watchlist_hits": []
   },
   {
-   "title": "[더나은미래 경제브리핑] ‘통합 대한항공’, 국토부 운항증명 최종 승...",
+   "title": "[더나은미래 경제브리핑] ‘통합 대한항공’ 운항증명 최종 승인, 17일 ...",
    "url": "https://futurechosun.com/?p=169841",
    "published": "2026-12-16 18:26",
    "topic": "증시",
@@ -243,22 +283,6 @@
    "title": "5천피 무너졌다가 또 간신히 회복…삼전닉스 반등",
    "url": "https://biz.sbs.co.kr/article_hub/20000353256?division=NAVER",
    "published": "2026-12-16 18:07",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"반도체보다 이것 챙겨라\"… 운용사가 꼽은 2027년 투자 전략",
-   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003564",
-   "published": "2026-12-16 18:06",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[특징주] 파두(440110), 엇갈린 실적·주가…수주 훈풍 속 6세대 반등 발...",
-   "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339564",
-   "published": "2026-12-16 18:06",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -352,14 +376,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "美채권 매수 주춤한 개미, 국내채권은 이달 3조 베팅",
-   "url": "https://www.sedaily.com/article/20127578?ref=naver",
-   "published": "2026-12-16 17:54",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "4대 지주 카드사 CEO 3연임·1교체 확정···2027년 본업 수익성 관건",
    "url": "http://www.finomy.com/news/articleView.html?idxno=270201",
    "published": "2026-12-16 17:54",
@@ -380,22 +396,6 @@
    "url": "https://www.sedaily.com/article/20127568?ref=naver",
    "published": "2026-12-16 17:49",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[메가이슈분석] 한국은행 세종 이전 논란…통화정책 독립성 쟁점 부상",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600835641889",
-   "published": "2026-12-16 17:44",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[위클리오늘] 코스피 장중 4860 밀렸다 5039 마감···기타법인 9244억·...",
-   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805831",
-   "published": "2026-12-16 17:40",
-   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
