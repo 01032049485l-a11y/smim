@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1216",
  "issue_no": 89,
- "published_at": "2026-12-16T18:11:25+09:00",
+ "published_at": "2026-12-16T18:18:22+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci59QckSDPsUnXQq5szwT, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci59wM6iHn6j4VzfBMCyN, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 80
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1355.98,
-    "change": 32.74,
-    "change_pct": 2.47,
+    "value": 1356.14,
+    "change": 32.9,
+    "change_pct": 2.49,
     "trend": "up",
     "trend_label": "상승세",
     "series": [
@@ -141,7 +141,7 @@
      1325.91,
      1323.32,
      1323.24,
-     1355.98
+     1356.14
     ]
    }
   ]
@@ -184,16 +184,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "수익률·경쟁력 참패인데 대표상품? 한화운용의 '방산'딜레마",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010006200",
+   "title": "삼성전자 DX 임원 연봉 동결에…동행노조 '성과보상도 반납해야'",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907018",
    "published": "2026-12-16 18:04",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "삼성전자 DX 임원 연봉 동결에…동행노조 '성과보상도 반납해야'",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907018",
+   "title": "수익률·경쟁력 참패인데 대표상품? 한화운용의 '방산'딜레마",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010006200",
    "published": "2026-12-16 18:04",
    "topic": "반도체",
    "ticker_prices": [],
@@ -296,16 +296,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "美채권 매수 주춤한 개미, 국내채권은 이달 3조 베팅",
-   "url": "https://www.sedaily.com/article/20127578?ref=naver",
+   "title": "4대 지주 카드사 CEO 3연임·1교체 확정···2027년 본업 수익성 관건",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270201",
    "published": "2026-12-16 17:54",
    "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "4대 지주 카드사 CEO 3연임·1교체 확정···2027년 본업 수익성 관건",
-   "url": "http://www.finomy.com/news/articleView.html?idxno=270201",
+   "title": "美채권 매수 주춤한 개미, 국내채권은 이달 3조 베팅",
+   "url": "https://www.sedaily.com/article/20127578?ref=naver",
    "published": "2026-12-16 17:54",
    "topic": "금융",
    "ticker_prices": [],
@@ -368,16 +368,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "코스피, 저가매수세 유입에 상승 마감...'오천피' 사수",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160143&t=NN",
+   "title": "467곳 13조 vs 삼전닉스 87조 … 자사주도 양극화",
+   "url": "https://www.mk.co.kr/article/12235901",
    "published": "2026-12-16 17:38",
    "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "467곳 13조 vs 삼전닉스 87조 … 자사주도 양극화",
-   "url": "https://www.mk.co.kr/article/12235901",
+   "title": "코스피, 저가매수세 유입에 상승 마감...'오천피' 사수",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160143&t=NN",
    "published": "2026-12-16 17:38",
    "topic": "증시",
    "ticker_prices": [],
