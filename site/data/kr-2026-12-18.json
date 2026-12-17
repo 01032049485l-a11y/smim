@@ -2,15 +2,15 @@
  "date": "2026-12-18",
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1218",
- "issue_no": 89,
- "published_at": "2026-12-18T08:30:49+09:00",
+ "issue_no": 90,
+ "published_at": "2026-12-18T08:47:09+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8AkX6YaZCEVrDoTZquc, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci8BziKVHx2UewY9D5zdW, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 81
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1339.44,
-    "change": -1.45,
-    "change_pct": -0.11,
+    "value": 1339.74,
+    "change": -1.15,
+    "change_pct": -0.09,
     "trend": "up",
     "trend_label": "상승세",
     "series": [
@@ -141,7 +141,7 @@
      1323.32,
      1323.24,
      1340.89,
-     1339.44
+     1339.74
     ]
    }
   ]
@@ -152,34 +152,130 @@
  "rejected": [],
  "newsroom": [
   {
-   "title": "마이크론, 역대급 실적에도 시간외 주가 하락…AI 메모리 호황 속 불확...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=852725",
-   "published": "2026-12-18 08:30",
+   "title": "[개장 전 주요 공시] SK이노베이션·롯데칠성음료·HD현대마린솔루션·N...",
+   "url": "https://www.g-enews.com/view.php?ud=202612180822011655923c501012_1",
+   "published": "2026-12-18 08:46",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "오라클 금융지원에 네오클라우드 공사 중단까지…AI 순환금융 '경고등'",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515533",
-   "published": "2026-12-18 08:30",
+   "title": "[뉴욕마켓워치] 반도체가 되살린 산타랠리 기대…주식↑채권·달러↓",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450242",
+   "published": "2026-12-18 08:46",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "나스닥 4% 뛰자 비트코인도 반등…한때 4만 6000달러 상승 [디센터 시황...",
-   "url": "https://www.decenter.kr/article/20128254?ref=naverdc",
-   "published": "2026-12-18 08:30",
+   "title": "[얼어붙은 채권조달] 고금리에 은행 찾던 기업들…연초 회사채 복귀 채...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450244",
+   "published": "2026-12-18 08:46",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "비트코인, 美 반도체주 강세에도 약세…6100만원선 등락",
+   "url": "https://www.newsis.com/view/NISX20261218_0003914332",
+   "published": "2026-12-18 08:44",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "AI 비관론 먹구름 걷히나...나스닥 이틀 연속 랠리에 마이크론 매출 366...",
-   "url": "https://www.livebiz.today/news/articleView.html?idxno=207781",
-   "published": "2026-12-18 08:30",
+   "title": "5000선 위협 넘긴 코스피…저평가 해소·연말 반등 시험대",
+   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372357",
+   "published": "2026-12-18 08:44",
    "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[머니톡스] 공장 없이 '1조 매출'…BTS가 이룬 산업적 가치",
+   "url": "https://www.yna.co.kr/view/AKR20261217183600546?input=1195m",
+   "published": "2026-12-18 08:44",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "비만약 시장 다시 뜨거워진다…국내 바이오 수혜주 찾기 분주",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515545",
+   "published": "2026-12-18 08:44",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "외국인 20조원 팔았는데…오히려 한국 주식 사들인 나라는 어디?",
+   "url": "https://www.kizmom.com/news/articleView.html?idxno=114719",
+   "published": "2026-12-18 08:42",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "마이크론, 분기 매출 636억달러 ‘역대 최대’…“2027년 HBM 완판”",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180815346020893",
+   "published": "2026-12-18 08:42",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "美기술주 훈풍에 반등…비트코인 4.5만달러대[코인 모닝콜]",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02036886645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-12-18 08:39",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "하나증권, 삼성E&A 목표가↑…수주 전망 추가 반영",
+   "url": "https://www.yna.co.kr/view/AKR20261218030600008?input=1195m",
+   "published": "2026-12-18 08:39",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[얼어붙은 채권조달] 'AAA' 초우량채 쏟아져…미래대응기금에 맑아진 전...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450238",
+   "published": "2026-12-18 08:38",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "악재엔 민감, 호재엔 신중…코스피 반등 어디까지 [어제장 오늘장]",
+   "url": "https://biz.sbs.co.kr/article_hub/20000353613?division=NAVER",
+   "published": "2026-12-18 08:36",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[해외시황] 뉴욕증시, AI 투자심리 회복에 '급등'…나스닥 4.14%↑",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=759753",
+   "published": "2026-12-18 08:36",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[새 행장 탐구 ③ 강성묵 하나은행장] 하나증권 흑자 전환 이끈 위기관...",
+   "url": "https://www.globalepic.co.kr/view.php?ud=2026121808293015087cc35ccc5c_29",
+   "published": "2026-12-18 08:36",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450236",
+   "published": "2026-12-18 08:34",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -192,22 +288,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261218016751009?input=1195m",
-   "published": "2026-12-18 08:29",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "엔비디아 11.9% 급등…뉴욕증시 이틀째 랠리",
-   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261218082904l73",
-   "published": "2026-12-18 08:29",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[모닝 리포트] \"미래대응기금, 국내 채권 70조원 매수 여력…국고채·크...",
    "url": "https://www.newspim.com/news/view/20261218000118",
    "published": "2026-12-18 08:29",
@@ -216,34 +296,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "'AI 최대 수혜' 마이크론, 분기 매출 85조원 366%↑ 쾌거",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307537",
-   "published": "2026-12-18 08:28",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "주가 차트 올린 짐 비앙코 \"상당한 하락세의 끝…매우 강세적 상황\"",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450232",
-   "published": "2026-12-18 08:28",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"삼전·닉스 반도체 대형주 중심 상승 출발할 것\"",
+   "title": "\"삼전·닉스 상승 출발\" 전망…마이크론 주가 휘청였는데 왜?",
    "url": "https://www.edaily.co.kr/News/Read?newsId=02004086645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "published": "2026-12-18 08:26",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "러트닉 옹호에 엔비디아 급등...나스닥 4.14%↑ [뉴욕증시]",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2032653",
-   "published": "2026-12-18 08:20",
-   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -252,14 +308,6 @@
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515521",
    "published": "2026-12-18 08:16",
    "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096579",
-   "published": "2026-12-18 08:14",
-   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -275,7 +323,7 @@
    "title": "기술주 랠리·약달러에 원화 강세… 원/달러 환율, 1330원대 초반 시험 ...",
    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733675",
    "published": "2026-12-18 08:12",
-   "topic": "금융",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -284,14 +332,6 @@
    "url": "https://www.newspim.com/news/view/20261218000101",
    "published": "2026-12-18 08:11",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "DB증권 \"내년 초 회사채 시장에 자금 몰린다…3년물 강세 기대\"",
-   "url": "http://www.popcornnews.net/news/articleView.html?idxno=144651",
-   "published": "2026-12-18 08:10",
-   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -328,14 +368,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "[아주증시포커스] 자본시장 신흥권력 대전환위, 세 번째 과제는 '적대적...",
-   "url": "https://www.ajunews.com/view/20261218075532846",
-   "published": "2026-12-18 08:00",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[박정식의 국내 주식시황] 美 반도체 다시 달린다…코스피 5200선 넘어 상...",
    "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307377",
    "published": "2026-12-18 07:58",
@@ -352,34 +384,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "미 연준 자산 6조 7,497억 달러…주간 평균과 수요일 재무부 잔액은 반대",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=852709",
-   "published": "2026-12-18 07:58",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "원·달러 환율, 1342.0원…달러, 안전자산 선호 약화에 하락",
    "url": "http://www.joseilbo.com/news/news_read.php?uid=582109&class=18&grp=",
    "published": "2026-12-18 07:57",
    "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[증권당국 10대 뉴스] 잇단 정책 유턴…개혁 주도권마저 민간에",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450222",
-   "published": "2026-12-18 07:52",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "안랩, 보안 수요 확대 기대에 급등 [애프터마켓 리뷰]",
-   "url": "https://biz.sbs.co.kr/article_hub/20000353600?division=NAVER",
-   "published": "2026-12-18 07:50",
-   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -395,22 +403,6 @@
    "title": "[채권/외환] 美 10년물 금리 5% 육박…증시 반등에 달러는 약세",
    "url": "https://www.newspim.com/news/view/20261218000078",
    "published": "2026-12-18 07:34",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[뉴욕증시] AI 반도체 랠리에 급등세…나스닥 4%↑",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307530",
-   "published": "2026-12-18 07:30",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[KFT 모닝 브리프] 2026.12.18 — 오늘 꼭 알아야 할 국내외 경제뉴스",
-   "url": "https://www.fntimes.com/html/view.php?ud=202612180706439157141825007d_18",
-   "published": "2026-12-18 07:26",
    "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -468,6 +460,14 @@
    "url": "https://www.news2day.co.kr/article/20261216500003",
    "published": "2026-12-18 04:16",
    "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "“개스비 대신 달린 만큼 세금 내나”… 캘리포니아 주행세 검토",
+   "url": "https://www.radiokorea.com/news/article.php?uid=512939",
+   "published": "2026-12-18 03:56",
+   "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
   }
