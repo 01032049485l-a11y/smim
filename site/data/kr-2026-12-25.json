@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1225",
  "issue_no": 92,
- "published_at": "2026-12-25T10:43:14+09:00",
+ "published_at": "2026-12-25T11:11:04+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiMbWYxz3rkmnHfWrXJ4n, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiMddgHCRH5tjFtAEKVpY, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 83
  },
  "models": {
@@ -152,6 +152,94 @@
  "rejected": [],
  "newsroom": [
   {
+   "title": "인텔 주가 57.07달러로 밀려…중국 AI 반도체 수출 규제 불확실성 확대",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=855100",
+   "published": "2026-12-25 11:10",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "월가, 내년 美 증시 전망 극과 극...AI 투자·금리 향방이 최대 변수",
+   "url": "https://www.m-economynews.com/news/article.html?no=74796",
+   "published": "2026-12-25 11:06",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[데스크 칼럼] 독립성 보장한다더니…'정책 공조' 위해 한은 옮기라는 ...",
+   "url": "https://www.asiatime.co.kr/article/20261223500488",
+   "published": "2026-12-25 11:02",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
+   "url": "https://www.sedaily.com/article/20131039?ref=naver",
+   "published": "2026-12-25 11:01",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "골드만삭스, 티맵모빌리티 지분 81.5% 6000억에 인수",
+   "url": "https://www.sedaily.com/article/20131042?ref=naver",
+   "published": "2026-12-25 11:01",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수",
+   "url": "https://www.sedaily.com/article/20131041?ref=naver",
+   "published": "2026-12-25 11:01",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "1555→1330원 ‘역V자’ 그린 원/달러 환율…내년 1200원대 찍을까 [2026년...",
+   "url": "https://biz.heraldcorp.com/article/10980213?ref=naver",
+   "published": "2026-12-25 11:01",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[2026 결산] ETF 파는 은행, 예금 파는 증권사",
+   "url": "https://www.press9.kr/news/articleView.html?idxno=90997",
+   "published": "2026-12-25 11:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"한은 정권 마이너스통장 아냐\"…나경원, 발권력 동원 검토 의혹 직격",
+   "url": "https://magazine.hankyung.com/business/article/202612251978b",
+   "published": "2026-12-25 10:59",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시",
+   "url": "https://www.chosun.com/economy/stock-finance/2026/12/25/QIUQ56YOPZCR7KCQDKN6PENXIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published": "2026-12-25 10:56",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
+   "url": "https://www.yna.co.kr/view/AKR20261225025200009?input=1195m",
+   "published": "2026-12-25 10:55",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
    "title": "트럼프, 거부권 시사 하루 만에 입장 바꿔 “대중 반도체 수출통제법 서...",
    "url": "https://www.wikitree.co.kr/articles/1186355",
    "published": "2026-12-25 10:40",
@@ -176,16 +264,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격",
-   "url": "https://www.etnews.com/20261225000025",
+   "title": "日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓",
+   "url": "https://www.newsis.com/view/NISX20261225_0003923929",
    "published": "2026-12-25 10:35",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓",
-   "url": "https://www.newsis.com/view/NISX20261225_0003923929",
+   "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격",
+   "url": "https://www.etnews.com/20261225000025",
    "published": "2026-12-25 10:35",
    "topic": "반도체",
    "ticker_prices": [],
@@ -208,34 +296,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "속슬(SOXL)·속스(SOXS) 쏠림…48종목 결제액 감소",
-   "url": "http://www.kjdaily.com/article.php?aid=1798161791696349276",
-   "published": "2026-12-25 10:24",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[심양섭의 정론직격] 왜 이재명 정부는 한은을 공격하는가",
    "url": "https://www.pennmike.com/news/articleView.html?idxno=135314",
    "published": "2026-12-25 10:24",
    "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"내년 코스피 고점은 8000선\"…대형 증권사 8곳 전망치 보니",
-   "url": "https://magazine.hankyung.com/business/article/202612251947b",
-   "published": "2026-12-25 10:23",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "지수 편입 충격 딛고 신고가..앤트로픽, 스페이스X 시총 턱밑 추격",
-   "url": "https://kpenews.com/View.aspx?No=4374355",
-   "published": "2026-12-25 10:20",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -336,82 +400,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "금융위 이어 한은·예보마저 현장 떠나라니…위기는 누가 대응하나요",
-   "url": "https://www.sedaily.com/article/20130992?ref=naver",
-   "published": "2026-12-25 09:01",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638999",
-   "published": "2026-12-25 09:00",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "아찔한 코스피, 9000 찍고 절벽으로…거래대금 '뚝' [2026 증시 결산]",
-   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207293",
-   "published": "2026-12-25 09:00",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "'주식시장의 봄' 언제 올까…이권희 대표가 내다본 2027년",
-   "url": "https://news.bizwatch.co.kr/article/market/2026/12/18/0005",
-   "published": "2026-12-25 09:00",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "앤트로픽 시총 2조달러·다우 5만 500선↑…뉴욕증시, 3년 멈췄던 ‘산타...",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569629193201",
-   "published": "2026-12-25 08:40",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "미중 무역전쟁 재개 신호…미국증시·한국증시 성탄절 이후 충격 오나",
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309081",
    "published": "2026-12-25 08:28",
    "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[뉴욕마켓워치] 산타랠리 첫날 美中 충돌 불안감…주식↑달러↓채권 혼...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451318",
-   "published": "2026-12-25 08:28",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[WHO] \"5년짜리 정부가 나라 망신\"…한국은행 세종 이전에 맞선 강영대는...",
-   "url": "https://www.ppss.kr/news/articleView.html?idxno=328619",
-   "published": "2026-12-25 08:10",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[2026 리와인드] 금융(은행·보험·카드)업계 10대뉴스",
-   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318317",
-   "published": "2026-12-25 08:06",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "'완판' 다음은 \"재유치\"..증권업계, 발행어음 만기 경쟁 본격화",
-   "url": "https://www.youthdaily.co.kr/news/article.html?no=231649",
-   "published": "2026-12-25 08:02",
-   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -467,6 +459,14 @@
    "title": "삼성전자 거래대금 23.4%↓…SK하이닉스 7.4%↑",
    "url": "http://www.kjdaily.com/article.php?aid=1798119625696340276",
    "published": "2026-12-24 22:44",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[NZSI INDEX] 2026년 12월23일… 좋은 기업의 주식은 매수하기 어렵고 부...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=95700",
+   "published": "2026-12-24 22:40",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
