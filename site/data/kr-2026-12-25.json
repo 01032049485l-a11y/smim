@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1225",
  "issue_no": 92,
- "published_at": "2026-12-25T11:11:04+09:00",
+ "published_at": "2026-12-25T11:44:24+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiMddgHCRH5tjFtAEKVpY, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiMgB6anJR8A9rhoMAtxt, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 83
  },
  "models": {
@@ -106,8 +106,8 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1333.06,
-    "change": -3.19,
+    "value": 1333.02,
+    "change": -3.23,
     "change_pct": -0.24,
     "trend": "flat",
     "trend_label": "보합권",
@@ -141,7 +141,7 @@
      1331.51,
      1336.33,
      1336.25,
-     1333.06
+     1333.02
     ]
    }
   ]
@@ -151,6 +151,46 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "직원 1시간 일할 때 AI는 12시간 넘게 작업?… 앤트로픽의 역설",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=582608&class=42&grp=",
+   "published": "2026-12-25 11:42",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451323",
+   "published": "2026-12-25 11:32",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=760795",
+   "published": "2026-12-25 11:28",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "엔비디아 올해 93조원 투자…내년 위축 전망도",
+   "url": "https://biz.sbs.co.kr/article_hub/20000355036?division=NAVER",
+   "published": "2026-12-25 11:22",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼전닉스 주춤할 때 날았다…'한 달 새 79%' 질주한 종목",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250023&t=NN",
+   "published": "2026-12-25 11:20",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "인텔 주가 57.07달러로 밀려…중국 AI 반도체 수출 규제 불확실성 확대",
    "url": "https://www.jemin.com/news/articleView.html?idxno=855100",
@@ -224,7 +264,7 @@
    "watchlist_hits": []
   },
   {
-   "title": "코스피 고점에서 3100조원 넘게 증발...상처뿐인 올해 국내 증시",
+   "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?",
    "url": "https://www.chosun.com/economy/stock-finance/2026/12/25/QIUQ56YOPZCR7KCQDKN6PENXIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
    "published": "2026-12-25 10:56",
    "topic": "증시",
@@ -252,38 +292,6 @@
    "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114310",
    "published": "2026-12-25 10:40",
    "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "산타 랠리 첫날 다우 0.86% 상승…반도체는 트럼프 발언에 하락",
-   "url": "https://www.tjb.co.kr/news05/bodo/view/id/107666",
-   "published": "2026-12-25 10:38",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "日증시, 트럼프 칩통제법 서명 주목하며 하락 출발…닛케이지수 0.20%↓",
-   "url": "https://www.newsis.com/view/NISX20261225_0003923929",
-   "published": "2026-12-25 10:35",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격",
-   "url": "https://www.etnews.com/20261225000025",
-   "published": "2026-12-25 10:35",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "뉴욕증시, 미·중 무역 휴전 연장에 상승…빅테크 강세에도 반도체 ETF ...",
-   "url": "https://www.betanews.net/article/view/beta202612250001",
-   "published": "2026-12-25 10:34",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -364,14 +372,6 @@
    "url": "https://www.thepublic.kr/news/articleView.html?idxno=333199",
    "published": "2026-12-25 09:22",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "월가, 내년 미국 증시 전망 엇갈려…S&P500 최고 9000·최저 7000",
-   "url": "https://www.ziksir.com/news/articleView.html?idxno=158494",
-   "published": "2026-12-25 09:16",
-   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
