@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1225",
  "issue_no": 92,
- "published_at": "2026-12-25T09:34:15+09:00",
+ "published_at": "2026-12-25T10:10:55+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiMWFSCBvGQbAwHfHhTvD, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiMZ3fyvoLm3saw4macX4, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 83
  },
  "models": {
@@ -106,8 +106,8 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1333.06,
-    "change": -3.19,
+    "value": 1332.99,
+    "change": -3.26,
     "change_pct": -0.24,
     "trend": "flat",
     "trend_label": "보합권",
@@ -141,7 +141,7 @@
      1331.51,
      1336.33,
      1336.25,
-     1333.06
+     1332.99
     ]
    }
   ]
@@ -152,6 +152,86 @@
  "rejected": [],
  "newsroom": [
   {
+   "title": "[마켓펄스] 뉴욕증시 찾아온 산타…반도체는 '트럼프 암초'",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131983",
+   "published": "2026-12-25 10:10",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "내년 투자전략은?…한투증권, 26~27일 '2027년 증시 대전망' 특집방송",
+   "url": "https://www.newsis.com/view/NISX20261224_0003923180",
+   "published": "2026-12-25 10:00",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "84조 산 개미들의 다음 선택…‘매달 따박따박’ 월배당·연 5.9% 특판 뜬...",
+   "url": "https://magazine.hankyung.com/business/article/202612164927b",
+   "published": "2026-12-25 09:57",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2027년 금시세 전망…국제 금값 5000달러 되면 한 돈 얼마?",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309141",
+   "published": "2026-12-25 09:54",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2027년 미국증시 전망 극과 극…AI 성장에도 반도체주 불안한 이유",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309139",
+   "published": "2026-12-25 09:50",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "트럼프 서명 전망에 반도체만 약세…뉴욕증시 상승",
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56433",
+   "published": "2026-12-25 09:48",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니",
+   "url": "https://www.mk.co.kr/article/12242729",
+   "published": "2026-12-25 09:47",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01436646645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2026-12-25 09:47",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "연준 긴축에 달러 4년 만의 최대 강세..원화는 거꾸로 7.8% 절상",
+   "url": "https://kpenews.com/View.aspx?No=4374339",
+   "published": "2026-12-25 09:42",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
+   "url": "https://www.hankyung.com/article/2026122518987",
+   "published": "2026-12-25 09:39",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
    "title": "[오늘 일본은] 혼다, 닛산에 자본 제휴 제안…토요타까지 가세한 자동차...",
    "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89787",
    "published": "2026-12-25 09:30",
@@ -160,24 +240,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "해킹 무서워 다시 종이와 필름으로?…월가서 부활하는 ‘아날로그 주식...",
-   "url": "https://biz.heraldcorp.com/article/10979884?ref=naver",
-   "published": "2026-12-25 09:28",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "국장 투자 심리 55점까지 올라… 최근 72거래일 중 가장 높다",
-   "url": "https://www.tokenpost.kr/news/economy/460199",
+   "title": "[집중분석] 병오년 K-메모리의 빛과 그림자…수출은 황금기, 주가는 혹...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=333199",
    "published": "2026-12-25 09:22",
    "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "[집중분석] 병오년 K-메모리의 빛과 그림자…수출은 황금기, 주가는 혹...",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=333199",
+   "title": "국장 투자 심리 55점까지 올라… 최근 72거래일 중 가장 높다",
+   "url": "https://www.tokenpost.kr/news/economy/460199",
    "published": "2026-12-25 09:22",
    "topic": "증시",
    "ticker_prices": [],
@@ -208,38 +280,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "미래에셋자산운용 TIGER 글로벌AI사이버보안 ETF 순자산 2000억원 넘어",
-   "url": "https://www.seoultimes.news/news/article.html?no=2000104017",
-   "published": "2026-12-25 09:11",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "트럼프, 반도체 수출통제법 서명 결정⋯中은 ‘단호한 대응’ 경고 [종...",
-   "url": "https://www.etoday.co.kr/news/view/2665345",
-   "published": "2026-12-25 09:10",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[김대호 인물] 공매도 저승사자 마이클 버리... 브로드컴 콜옵션",
-   "url": "https://www.g-enews.com/view.php?ud=202612250901106634906806b77b_1",
-   "published": "2026-12-25 09:08",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[금융핫이슈] 내년 '만스피' 가능할까…코스피와 삼전닉스 주가를 가를...",
-   "url": "https://www.pennmike.com/news/articleView.html?idxno=135261",
-   "published": "2026-12-25 09:02",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "매년 코스닥 찾아온 산타…올해도 랠리 이어질까",
    "url": "https://www.dailian.co.kr/news/view/1731725/?sc=Naver",
    "published": "2026-12-25 09:01",
@@ -248,18 +288,18 @@
    "watchlist_hits": []
   },
   {
-   "title": "“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스",
-   "url": "https://www.ddaily.co.kr/page/view/2026122414084739285",
-   "published": "2026-12-25 09:01",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "금융위 이어 한은·예보마저 현장 떠나라니…위기는 누가 대응하나요",
    "url": "https://www.sedaily.com/article/20130992?ref=naver",
    "published": "2026-12-25 09:01",
    "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638999",
+   "published": "2026-12-25 09:00",
+   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -274,14 +314,6 @@
   {
    "title": "'주식시장의 봄' 언제 올까…이권희 대표가 내다본 2027년",
    "url": "https://news.bizwatch.co.kr/article/market/2026/12/18/0005",
-   "published": "2026-12-25 09:00",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638999",
    "published": "2026-12-25 09:00",
    "topic": "증시",
    "ticker_prices": [],
@@ -344,15 +376,7 @@
    "watchlist_hits": []
   },
   {
-   "title": "[지방이전의 그늘③] 국책은행 서울 남는데…돈 풀고 거두는 한은 '세종...",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907949",
-   "published": "2026-12-25 08:00",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"'현대' 붙으면 다 오른다\"…한 달 새 79% 뛴 대반전 종목 [분석+]",
+   "title": "'현대' 붙으면 줄줄이 다 오르네…한 달 새 79%나 뛴 종목 [분석+]",
    "url": "https://www.hankyung.com/article/2026122411036",
    "published": "2026-12-25 07:37",
    "topic": "자동차",
@@ -368,34 +392,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "금리 계속 올린다는데…2019년 'Fed 피벗' 재연되나[주末머니]",
-   "url": "https://view.asiae.co.kr/article/2026122411023781534",
-   "published": "2026-12-25 07:23",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
    "url": "https://www.newsway.co.kr/news/view?ud=2026122314505677653",
    "published": "2026-12-25 07:06",
    "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "“분양 늘린다” 건설 CEO 9% 뿐…‘닥공’엔 77%가 회의적 [부동산360]",
-   "url": "https://biz.heraldcorp.com/article/10980074?ref=naver",
-   "published": "2026-12-25 07:01",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[다음주 환율전망] 연말 달러 매도에 1330원대 등락…美 긴축 전망은 변...",
-   "url": "https://www.goodkyung.com/news/articleView.html?idxno=294839",
-   "published": "2026-12-25 07:00",
-   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -420,14 +420,6 @@
    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639111",
    "published": "2026-12-25 00:26",
    "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[더페어 돋보기] PBR 0.8배 구간까지 밀린 코스피…이익·수출 개선에도...",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98698",
-   "published": "2026-12-25 00:02",
-   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -467,6 +459,14 @@
    "title": "“K바이오? 제가 잘한겁니다만”…삼성에피스 나홀로 급등한 이유",
    "url": "https://www.mk.co.kr/article/12242612",
    "published": "2026-12-24 19:31",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[주간 코스닥 외국인] 레인보우로보틱스부터 알테오젠까지…선택은 성...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517875",
+   "published": "2026-12-24 18:50",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
