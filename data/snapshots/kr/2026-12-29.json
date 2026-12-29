@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1229",
  "issue_no": 94,
- "published_at": "2026-12-29T12:58:01+09:00",
+ "published_at": "2026-12-29T13:08:16+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVM2N1nqoGAGzapCcw82, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVMog1WyiLxoS19nCW3H, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 85
  },
  "models": {
@@ -24,9 +24,9 @@
    {
     "label": "코스피",
     "ticker": "KOSPI",
-    "value": 5229.23,
-    "change": 90.14,
-    "change_pct": 1.75,
+    "value": 5216.2,
+    "change": 77.11,
+    "change_pct": 1.5,
     "trend": "down",
     "trend_label": "하락세",
     "series": [
@@ -59,15 +59,15 @@
      5223.44,
      5246.43,
      5139.09,
-     5229.23
+     5216.2
     ]
    },
    {
     "label": "코스닥",
     "ticker": "KOSDAQ",
-    "value": 754.45,
-    "change": 16.75,
-    "change_pct": 2.27,
+    "value": 753.98,
+    "change": 16.28,
+    "change_pct": 2.21,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -100,15 +100,15 @@
      740.53,
      737.23,
      737.7,
-     754.45
+     753.98
     ]
    },
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1334.18,
-    "change": 0.93,
-    "change_pct": 0.07,
+    "value": 1333.08,
+    "change": -0.17,
+    "change_pct": -0.01,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -140,7 +140,7 @@
      1336.33,
      1336.25,
      1333.25,
-     1334.18
+     1333.08
     ]
    }
   ]
@@ -150,6 +150,78 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "미국, 군사기업 명단서 중국 창신메모리 제외",
+   "url": "https://www.naeil.com/news/read/613968?ref=naver",
+   "published": "2026-12-29 13:06",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "에프에스티, 임직원 RSU 지급에 자사주 2430주 처분",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682649",
+   "published": "2026-12-29 13:06",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[2026년 자본시장 결산 ③ 주요국 통화 긴축] 중동전쟁 발 유가 급등 →...",
+   "url": "https://www.naeil.com/news/read/613933?ref=naver",
+   "published": "2026-12-29 13:06",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "돈벼락과 날벼락…격동의 2026",
+   "url": "https://www.naeil.com/news/read/613966?ref=naver",
+   "published": "2026-12-29 13:02",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "올해 주식·일반회사채 자금조달 29% 급감",
+   "url": "https://www.naeil.com/news/read/613888?ref=naver",
+   "published": "2026-12-29 13:02",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "시진핑 따라가는 트럼프…41개 기업에 정부 지분투자",
+   "url": "https://www.chosun.com/economy/int_economy/2026/12/29/J5INOM6W7JD7VCARY43EYNEKCU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published": "2026-12-29 13:01",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "두산에너빌리티, 수주 10조원에도 주가 60% 하락…현금유출·보증부담 과...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309291",
+   "published": "2026-12-29 13:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "‘PF 연착륙’이라는데…토담대 연체율 36% 육박, 부실우려 여신 15.1조",
+   "url": "http://www.joseilbo.com/news/news_read.php?uid=582771&class=18&grp=",
+   "published": "2026-12-29 13:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "본PF 연체채권 9% 증가 추산…토담대 연체율 36% 육박",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100353",
+   "published": "2026-12-29 12:58",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "[금융가 소식] KB국민은행, 최고 연 4.1% 예금 출시…신한 슈퍼SOL 1300만...",
    "url": "https://sateconomy.co.kr/news/view/1065581940724993",
@@ -199,34 +271,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "서진시스템 주가 25% 급등…영업이익 4배 전망, ESS 선급금 704억 주목",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312741",
-   "published": "2026-12-29 12:42",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "쿠바 상황 일단락될까…일단은 안심한 亞 증시[Asia오전]",
-   "url": "https://www.mt.co.kr/world/2026/12/29/2026122911451181850",
-   "published": "2026-12-29 12:33",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[새해 자본시장 달라지는 것들] 전자주총·생산적 ISA 도입·증시 사이드...",
    "url": "https://www.hidomin.com/news/articleView.html?idxno=735814",
    "published": "2026-12-29 12:30",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "“삼성전자 목표가 50만원”…교보證, 내년 영업이익 56% 증가 전망",
-   "url": "https://www.ddaily.co.kr/page/view/2026122912160016126",
-   "published": "2026-12-29 12:29",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -263,14 +311,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "IMF 구제금융 칼바람에 쓰러진 기업, 뿔뿔이 흩어진 가족 고난 버텨냈지...",
-   "url": "https://biz.heraldcorp.com/article/10982870?ref=naver",
-   "published": "2026-12-29 12:11",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[특징주] 외국인 '서진시스템·스피어', 기관 '삼성전자·지아이이노베...",
    "url": "https://www.newstnt.com/news/articleView.html?idxno=736191",
    "published": "2026-12-29 12:06",
@@ -283,38 +323,6 @@
    "url": "https://www.ytn.co.kr/_ln/0102_202612291205563281",
    "published": "2026-12-29 12:05",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "PF대출 2개 분기 연속 증가해 118조원…토담대 연체율 35%",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026122909522715095",
-   "published": "2026-12-29 12:02",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "금융당국, PF 규제완화 6개월 연장…토담대 연체율 36% 육박",
-   "url": "https://www.asiatime.co.kr/article/20261229500099",
-   "published": "2026-12-29 12:02",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "연체율 상승에…금융당국, 부동산PF 규제 6개월 더 완화",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=03486646645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "published": "2026-12-29 12:02",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "브리지론 불 껐더니 본PF로 번진 연체…증권사 30% 육박",
-   "url": "https://www.fnnews.com/news/202612291114588907",
-   "published": "2026-12-29 12:02",
-   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -351,16 +359,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "[특징주] 지아이이노베이션, 유한양행에 최대 5035억 알레르기 신약 기...",
-   "url": "https://www.widedaily.com/news/articleView.html?idxno=307017",
+   "title": "[특징주] 넥스아이, 연말 배당락 후 새내기·바이오주 매수세 확산에 장...",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=307015",
    "published": "2026-12-29 11:40",
    "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "[특징주] 넥스아이, 연말 배당락 후 새내기·바이오주 매수세 확산에 장...",
-   "url": "https://www.widedaily.com/news/articleView.html?idxno=307015",
+   "title": "[특징주] 지아이이노베이션, 유한양행에 최대 5035억 알레르기 신약 기...",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=307017",
    "published": "2026-12-29 11:40",
    "topic": "바이오",
    "ticker_prices": [],
@@ -459,14 +467,6 @@
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518634",
    "published": "2026-12-29 09:26",
    "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "실적은 하이브리드로, 몸값은 로봇으로…현대차 '쌍끌이' 성장 전망",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570325137894",
-   "published": "2026-12-29 08:48",
-   "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
   }
