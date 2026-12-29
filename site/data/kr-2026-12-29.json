@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1229",
  "issue_no": 94,
- "published_at": "2026-12-29T12:32:21+09:00",
+ "published_at": "2026-12-29T12:58:01+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVK4qe2iEFbt4WFFNYvN, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVM2N1nqoGAGzapCcw82, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 85
  },
  "models": {
@@ -24,9 +24,9 @@
    {
     "label": "코스피",
     "ticker": "KOSPI",
-    "value": 5218.6,
-    "change": 79.51,
-    "change_pct": 1.55,
+    "value": 5229.23,
+    "change": 90.14,
+    "change_pct": 1.75,
     "trend": "down",
     "trend_label": "하락세",
     "series": [
@@ -59,15 +59,15 @@
      5223.44,
      5246.43,
      5139.09,
-     5218.6
+     5229.23
     ]
    },
    {
     "label": "코스닥",
     "ticker": "KOSDAQ",
-    "value": 751.78,
-    "change": 14.08,
-    "change_pct": 1.91,
+    "value": 754.45,
+    "change": 16.75,
+    "change_pct": 2.27,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -100,15 +100,15 @@
      740.53,
      737.23,
      737.7,
-     751.78
+     754.45
     ]
    },
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1335.08,
-    "change": 1.83,
-    "change_pct": 0.14,
+    "value": 1334.18,
+    "change": 0.93,
+    "change_pct": 0.07,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -140,7 +140,7 @@
      1336.33,
      1336.25,
      1333.25,
-     1335.08
+     1334.18
     ]
    }
   ]
@@ -150,6 +150,70 @@
  "exits": [],
  "rejected": [],
  "newsroom": [
+  {
+   "title": "[금융가 소식] KB국민은행, 최고 연 4.1% 예금 출시…신한 슈퍼SOL 1300만...",
+   "url": "https://sateconomy.co.kr/news/view/1065581940724993",
+   "published": "2026-12-29 12:56",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[시사플랫폼] “올해 증시 구조적 한계점 확인…내년 증시 최대변수는 ...",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750744&ref=A",
+   "published": "2026-12-29 12:51",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피·코스닥 나란히 2% 강세⋯배당락 우려 딛고 반등",
+   "url": "https://www.etoday.co.kr/news/view/2666330",
+   "published": "2026-12-29 12:50",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼성전자·SK하이닉스 2.7조원 거래…제논 5천억 돌파",
+   "url": "https://www.kjdaily.com/article.php?aid=1798515305696607276",
+   "published": "2026-12-29 12:46",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼성SDI 주가 10% 급등…중국 배터리 수출 환급 폐지, ESS 수익성 개선 ...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312743",
+   "published": "2026-12-29 12:46",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"최대 375% 날았다\"···코스피 대형주 수익률 'TOP3' 내년 전망은",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026122911480841457",
+   "published": "2026-12-29 12:44",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "서진시스템 주가 25% 급등…영업이익 4배 전망, ESS 선급금 704억 주목",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312741",
+   "published": "2026-12-29 12:42",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "쿠바 상황 일단락될까…일단은 안심한 亞 증시[Asia오전]",
+   "url": "https://www.mt.co.kr/world/2026/12/29/2026122911451181850",
+   "published": "2026-12-29 12:33",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
   {
    "title": "[새해 자본시장 달라지는 것들] 전자주총·생산적 ISA 도입·증시 사이드...",
    "url": "https://www.hidomin.com/news/articleView.html?idxno=735814",
@@ -191,22 +255,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "미국 국방부, 중국 인민해방군 지원 기업 명단에서 창신메모리 제외",
-   "url": "https://www.huffingtonpost.kr/article/263327",
-   "published": "2026-12-29 12:12",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "6대 그룹 '올해 정책' 소비자 반응 살펴보니 반도체·AI엔 열광, 친환경...",
-   "url": "https://www.thebigdata.co.kr/view.php?ud=202612290025324605d0a8833aad_23",
-   "published": "2026-12-29 12:12",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "금융당국, 부동산 PF 규제완화 내년 6월까지 연장…연체율 4.58%",
    "url": "https://www.dailian.co.kr/news/view/1733139/?sc=Naver",
    "published": "2026-12-29 12:12",
@@ -223,26 +271,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "[오전시황] 코스닥 상한가, 소마젠, 파라택시스이더리움, 삼진엘앤디, 플...",
-   "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39087",
-   "published": "2026-12-29 12:10",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[특징주] 외국인 '서진시스템·스피어', 기관 '삼성전자·지아이이노베...",
    "url": "https://www.newstnt.com/news/articleView.html?idxno=736191",
    "published": "2026-12-29 12:06",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[2027 신년사] 중견련 최진식 \"양극화 넘어 전 산업 균형잡힌 발전\"",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100278",
-   "published": "2026-12-29 12:06",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -295,22 +327,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "부동산 PF대출 두 분기 연속 증가…연체율 4.58%로 소폭 상승",
-   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735368",
-   "published": "2026-12-29 12:00",
-   "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"탈세계화가 물가 선택했다\"…미국 3%대 인플레이션 고착 진단",
-   "url": "https://www.tokenpost.kr/news/cryptocurrency/461612",
-   "published": "2026-12-29 11:58",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[속보] 한화솔루션 주가 11% 급등…장중 VI 발동, 연말 흐름 이목",
    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639773",
    "published": "2026-12-29 11:54",
@@ -335,22 +351,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "코스피 1%대 상승세 지속…코스닥도 강세",
-   "url": "http://www.yonhapnewstv.co.kr/news/MYH20261229114402KjJ",
-   "published": "2026-12-29 11:44",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[특징주] 넥스아이, 연말 배당락 후 새내기·바이오주 매수세 확산에 장...",
-   "url": "https://www.widedaily.com/news/articleView.html?idxno=307015",
-   "published": "2026-12-29 11:40",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[특징주] 지아이이노베이션, 유한양행에 최대 5035억 알레르기 신약 기...",
    "url": "https://www.widedaily.com/news/articleView.html?idxno=307017",
    "published": "2026-12-29 11:40",
@@ -359,10 +359,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "개인 매수 전환 코스피 장중 5200 회복",
-   "url": "https://biz.sbs.co.kr/article_hub/20000355561?division=NAVER",
-   "published": "2026-12-29 11:39",
-   "topic": "증시",
+   "title": "[특징주] 넥스아이, 연말 배당락 후 새내기·바이오주 매수세 확산에 장...",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=307015",
+   "published": "2026-12-29 11:40",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -415,26 +415,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "병원 밖 진료에 돈 몰린다… 스피어 급등 탄 디지털 헬스케어",
-   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518688",
-   "published": "2026-12-29 10:56",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "삼성SDI 주가 장중 7%대 올라, 중국 '배터리 생산능력 조절' 기대감에 2...",
    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455495",
    "published": "2026-12-29 10:52",
    "topic": "2차전지",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "코스피 장중 '저가매수세 유입' 1%대 상승 5190선, 코스닥도 소폭 올라",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455491",
-   "published": "2026-12-29 10:52",
-   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -466,6 +450,22 @@
    "title": "알멕·상신이디피가 먼저 쐈다… 리비안 공급망 재가동 신호탄?",
    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518672",
    "published": "2026-12-29 10:26",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "전기제품주 저가 매수세 유입… 식었던 2차전지 밸류체인 재점화",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518634",
+   "published": "2026-12-29 09:26",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "실적은 하이브리드로, 몸값은 로봇으로…현대차 '쌍끌이' 성장 전망",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570325137894",
+   "published": "2026-12-29 08:48",
    "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
