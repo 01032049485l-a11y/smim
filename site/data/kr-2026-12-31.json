@@ -2,15 +2,15 @@
  "date": "2026-12-31",
  "market_group": "KR",
  "report_id": "SMIM-KR-2026-1231",
- "issue_no": 95,
- "published_at": "2026-12-31T09:58:49+09:00",
+ "issue_no": 96,
+ "published_at": "2026-12-31T10:14:03+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYtycPdrnshEHpxGhC6Y, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiYv8zSZVPW8yoghXqoDa, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 87
  },
  "models": {
@@ -106,9 +106,9 @@
    {
     "label": "원/달러",
     "ticker": "USDKRW",
-    "value": 1332.63,
-    "change": 2.08,
-    "change_pct": 0.16,
+    "value": 1332.32,
+    "change": 1.77,
+    "change_pct": 0.13,
     "trend": "flat",
     "trend_label": "보합권",
     "series": [
@@ -140,7 +140,7 @@
      1333.25,
      1337.14,
      1330.55,
-     1332.63
+     1332.32
     ]
    }
   ]
@@ -151,34 +151,130 @@
  "rejected": [],
  "newsroom": [
   {
-   "title": "텍사스주, 이스라엘 국채 2억1500만 달러 조기 상환 요구…\"공공자금 운...",
-   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=413455",
-   "published": "2026-12-31 09:58",
+   "title": "SK하닉 동시호가 이상거래 방치 논란 … 거래소, 통정매매·시세조종 우...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150050.html",
+   "published": "2026-12-31 10:12",
    "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "['26 송년] 거침없이 달렸던 코스피…새해엔 '황소의 기운' 다시 한번",
-   "url": "https://news.tf.co.kr/read/photomovie/2406379.htm",
-   "published": "2026-12-31 09:56",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "새해 첫 증시 1월 4일 오전 10시 개장…평소보다 1시간 늦춰",
-   "url": "https://www.news2day.co.kr/article/20261231500067",
-   "published": "2026-12-31 09:54",
+   "title": "[데스크 칼럼] 송구영신 종소리 뒤로…탄핵벨과 사이드카에 대한민국은...",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=174913",
+   "published": "2026-12-31 10:10",
    "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "대신證 \"새해 코스피 반등 기대…삼성전자 실적·CES 주목\"",
-   "url": "https://www.ajunews.com/view/20261231095104080",
-   "published": "2026-12-31 09:54",
+   "title": "대신證 “코스피, 저평가 국면 지속…새해 반등 열쇠는 반도체 실적·CE...",
+   "url": "https://www.kukinews.com/article/view/kuk202612310036?mtm_campaign=naver",
+   "published": "2026-12-31 10:10",
    "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "대기업만 성과급 잔치?…한미반도체, 1인당 1.3억 주식 성과급",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309744",
+   "published": "2026-12-31 10:08",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "올해 코스피 상장 단 1건…IPO 12년만에 최저",
+   "url": "https://www.hankyung.com/article/202612301334r",
+   "published": "2026-12-31 10:07",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "한양증권 증시 예측 이벤트 참가자 60% \"내년 주도 업종도 '반도체'\"",
+   "url": "https://www.mt.co.kr/stock/2026/12/31/2026123109202733841",
+   "published": "2026-12-31 10:05",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "“내년 증시 주도주는 반도체”…개인 투자자 75% 코스피 강세 전망",
+   "url": "https://www.sedaily.com/article/20132993?ref=naver",
+   "published": "2026-12-31 10:05",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "45만전자·300만닉스는 어디로…줄줄이 후퇴하는 증권사 목표가",
+   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=308031",
+   "published": "2026-12-31 10:04",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "미국 투자회사 움직이자 국내 지주사도 주목…한화·HD현대 상승랠리 올...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519571",
+   "published": "2026-12-31 10:02",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "9000피에 웃고 5000피에 울었다…개미들의 2026년",
+   "url": "https://www.metroseoul.co.kr/article/20261231500042",
+   "published": "2026-12-31 10:02",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "박정호 교수 \"저성장 전망 뒤집은 한국 경제…내년 변수는 지정학적 리...",
+   "url": "https://news.mtn.co.kr/article/2026122410385265504",
+   "published": "2026-12-31 10:02",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "다시 뛴 물가에 미 금리마저…새해 '첩첩산중'",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1325823&inflow=N",
+   "published": "2026-12-31 10:02",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "한양증권 설문 응답자 \"2027년 주도주는 반도체…ETF 선호\"",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=221762",
+   "published": "2026-12-31 10:00",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[ETF 열전-2026 결산③] 220조원 거래된 '곱버스'…연간 수익률 -82%",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908710",
+   "published": "2026-12-31 10:00",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "538% 수익 vs 98.5% 손실…올해 가장 많이 오른 주식은 대한광통신·안랩",
+   "url": "https://www.newspim.com/news/view/20261230001166",
+   "published": "2026-12-31 10:00",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "12년만에 최저치 기록한 IPO…무신사 등 대어들 증시 입성 준비",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2036876",
+   "published": "2026-12-31 10:00",
+   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -186,7 +282,7 @@
    "title": "2027년 한미 증시 전망 '극과 극'…새해 방향 가를 'AI·금리'",
    "url": "http://www.newsprime.co.kr/news/article.html?no=761398",
    "published": "2026-12-31 09:48",
-   "topic": "반도체",
+   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -194,7 +290,7 @@
    "title": "[오늘의 외환분석] 22년 만의 12월 31일 거래",
    "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452054",
    "published": "2026-12-31 09:48",
-   "topic": "반도체",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -203,38 +299,6 @@
    "url": "https://www.the-today.com/news/articleView.html?idxno=95977",
    "published": "2026-12-31 09:48",
    "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"1만피 꿈꾸다 주식 어플 삭제\"... 개미들 웃고 울린 올해 코스피, 5천대...",
-   "url": "https://www.insight.co.kr/news/588081",
-   "published": "2026-12-31 09:46",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[조간브리핑] 9조 원짜리 한국형 AI, 그리고 GPU를 못 살 수도 있는 이유",
-   "url": "http://www.hellodd.com/news/articleView.html?idxno=114411",
-   "published": "2026-12-31 09:46",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"내가 왕년엔 9000이었는데\"…결국 제자리 찾아간 코스피",
-   "url": "https://www.newsis.com/view/NISX20261231_0003930715",
-   "published": "2026-12-31 09:45",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "뉴욕증시 3일째 동반 하락...다우 5만선 붕괴, AI 투자 우려 재부각",
-   "url": "https://www.ppss.kr/news/articleView.html?idxno=329419",
-   "published": "2026-12-31 09:45",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -255,22 +319,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "[위클리오늘] 국내 증시 연말 휴장···원·달러 환율 1330원대",
-   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807445",
-   "published": "2026-12-31 09:40",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "美 긴축 우려에도 환율 1330원대 초반…\"상방 압력 우세\"",
-   "url": "https://www.ajunews.com/view/20261231093040999",
-   "published": "2026-12-31 09:36",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "KB증권 “LG화학, 업황 회복 기대에도 실적 전망치 낮춰”…목표가 40만...",
    "url": "https://www.viva100.com/article/20261231500102",
    "published": "2026-12-31 09:36",
@@ -279,17 +327,9 @@
    "watchlist_hits": []
   },
   {
-   "title": "[2026 증권업 결산] 9000피 찍고 출렁…11조 벌어들인 증권사, 하반기 급...",
-   "url": "https://thetracker.co.kr/View.aspx?No=4380173",
-   "published": "2026-12-31 09:35",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "원·달러 환율, 0.9원 오른 1333.9원",
-   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/31/FITTMUROPZG7FKK5MCTATCOAV4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "published": "2026-12-31 09:33",
+   "title": "美 긴축 우려에도 환율 1330원대 초반…\"상방 압력 우세\"",
+   "url": "https://www.ajunews.com/view/20261231093040999",
+   "published": "2026-12-31 09:36",
    "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
@@ -303,18 +343,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "역대급 불장에 이어 반토막 위기까지…숫자로 돌아본 2026년 증시",
-   "url": "https://www.wikitree.co.kr/articles/1187910",
-   "published": "2026-12-31 09:32",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "한양증권, 설문 참여자 60% \"내년 증시 반도체가 주도\"",
-   "url": "http://www.finomy.com/news/articleView.html?idxno=271586",
-   "published": "2026-12-31 09:30",
-   "topic": "증시",
+   "title": "원·달러 환율, 0.9원 오른 1333.9원",
+   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/31/FITTMUROPZG7FKK5MCTATCOAV4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "published": "2026-12-31 09:33",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -335,26 +367,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "[김대호 진단] 2027년 금리인상 포고문... 연준 FOMC 의사록",
-   "url": "https://www.g-enews.com/view.php?ud=202612310915177474906806b77b_1",
-   "published": "2026-12-31 09:20",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[2026 증시 결산②] 25년 만에 1200 넘었는데…700대로 추락한 코스닥",
    "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104193",
    "published": "2026-12-31 09:08",
    "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[신년사 그 후①] \"같은 실수 반복 않겠다\"던 신한투자증권...내부통제 ...",
-   "url": "https://www.thebigdata.co.kr/view.php?ud=2026123016170040590ecbf9426b_23",
-   "published": "2026-12-31 09:02",
-   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -367,18 +383,18 @@
    "watchlist_hits": []
   },
   {
-   "title": "AI 인프라·반도체 웃고 방산·조선·바이오 울었다…2026년 업종·테마...",
-   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640247",
-   "published": "2026-12-31 09:00",
-   "topic": "바이오",
+   "title": "[신년사 그 후①] \"같은 실수 반복 않겠다\"던 신한투자증권...내부통제 ...",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=2026123016170040590ecbf9426b_23",
+   "published": "2026-12-31 09:02",
+   "topic": "금융",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "9000선 뚫고 반토막까지…웃지 못한 증시의 마지막",
-   "url": "https://news.jtbc.co.kr/article/NB12335612?influxDiv=NAVER",
+   "title": "AI 인프라·반도체 웃고 방산·조선·바이오 울었다…2026년 업종·테마...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640247",
    "published": "2026-12-31 09:00",
-   "topic": "금융",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -451,22 +467,6 @@
    "url": "https://www.edaily.co.kr/News/Read?newsId=01758086645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "published": "2026-12-31 07:17",
    "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "日닛케이지수 올해 61,000선 마감…연간 21% 올라 4년 연속 상승",
-   "url": "https://www.tfmedia.co.kr/news/article.html?no=210236",
-   "published": "2026-12-31 06:18",
-   "topic": "자동차",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "새해 첫 증시 변수는…美 반도체 수출통제·中 배터리 환급 폐지 [코주...",
-   "url": "https://www.sedaily.com/article/20132778?ref=naver",
-   "published": "2026-12-31 06:01",
-   "topic": "2차전지",
    "ticker_prices": [],
    "watchlist_hits": []
   }
