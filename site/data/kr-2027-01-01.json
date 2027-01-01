@@ -1,0 +1,494 @@
+{
+ "date": "2027-01-01",
+ "market_group": "KR",
+ "report_id": "SMIM-KR-2027-0101",
+ "issue_no": 96,
+ "published_at": "2027-01-01T10:20:31+09:00",
+ "status": "ai_failure",
+ "status_detail": {
+  "ai_attempts": 1,
+  "ai_failures": 1,
+  "ai_fail_rate": 1.0,
+  "ai_error_kind": "billing",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiapSWDVDYxdhyVAPcvMs, path: /v1/messages, type: invalid_request_error)",
+  "consecutive_failure_days": 88
+ },
+ "models": {
+  "bull": "claude-haiku-4-5-20251001",
+  "bear": "claude-haiku-4-5-20251001",
+  "judge": "claude-sonnet-5",
+  "news": "claude-haiku-4-5-20251001"
+ },
+ "market": {
+  "indices": [
+   {
+    "label": "코스피",
+    "ticker": "KOSPI",
+    "value": 5177.8,
+    "change": -60.64,
+    "change_pct": -1.16,
+    "trend": "flat",
+    "trend_label": "보합권",
+    "series": [
+     5067.44,
+     5137.89,
+     4869.96,
+     4708.54,
+     5006.03,
+     4697.51,
+     4711.21,
+     4915.68,
+     5221.17,
+     5284.58,
+     5348.86,
+     5518.27,
+     5241.55,
+     5223.94,
+     5328.41,
+     5260.88,
+     5351.09,
+     5064.32,
+     5131.24,
+     5010.04,
+     5039.69,
+     5153.66,
+     5150.48,
+     5290.34,
+     5173.41,
+     5223.44,
+     5246.43,
+     5139.09,
+     5238.44,
+     5177.8
+    ]
+   },
+   {
+    "label": "코스닥",
+    "ticker": "KOSDAQ",
+    "value": 779.11,
+    "change": 17.31,
+    "change_pct": 2.27,
+    "trend": "up",
+    "trend_label": "상승세",
+    "series": [
+     662.81,
+     684.81,
+     645.68,
+     635.45,
+     665.88,
+     650.64,
+     655.71,
+     708.99,
+     736.55,
+     731.72,
+     732.2,
+     756.13,
+     711.39,
+     707.27,
+     729.53,
+     724.63,
+     733.78,
+     707.88,
+     734.17,
+     740.52,
+     732.52,
+     743.46,
+     746.92,
+     759.19,
+     744.27,
+     740.53,
+     737.23,
+     737.7,
+     761.8,
+     779.11
+    ]
+   },
+   {
+    "label": "원/달러",
+    "ticker": "USDKRW",
+    "value": 1333.61,
+    "change": 3.06,
+    "change_pct": 0.23,
+    "trend": "flat",
+    "trend_label": "보합권",
+    "series": [
+     1344.31,
+     1341.02,
+     1342.65,
+     1342.97,
+     1343.53,
+     1331.47,
+     1323.98,
+     1327.48,
+     1325.58,
+     1316.39,
+     1315.91,
+     1311.71,
+     1317.26,
+     1317.1,
+     1325.91,
+     1323.32,
+     1323.24,
+     1340.89,
+     1353.2,
+     1338.8,
+     1342.4,
+     1331.51,
+     1336.33,
+     1336.25,
+     1333.25,
+     1337.14,
+     1330.55,
+     1333.61
+    ]
+   }
+  ]
+ },
+ "new_entries": [],
+ "holdings": [],
+ "exits": [],
+ "rejected": [],
+ "newsroom": [
+  {
+   "title": "[뉴욕증시 연간결산] S&P500 6.1% 올랐는데…서학개미 5조3천억원 산 반...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99561",
+   "published": "2027-01-01 10:16",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "새해 韓 경제, 반도체 날개 달고 4% 성장 전망",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892670",
+   "published": "2027-01-01 10:08",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=761491",
+   "published": "2027-01-01 10:06",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[전망] AI 확산과 반작용! 2027년 대한민국 패션시장을 관통할 패션 키워...",
+   "url": "http://www.fashionn.com/board/read_new.php?table=1004&number=63674",
+   "published": "2027-01-01 10:06",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[2027 산업 기상도] 토큰증권 원년·모험자본 20% 시대…증권사, 수익원...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=295018",
+   "published": "2027-01-01 10:00",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "'코리아 디스카운트'에서 '코리아 프리미엄'으로…주주환원 새 판 짠다",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035232",
+   "published": "2027-01-01 10:00",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "'만년 저평가' 코스닥 체질 개선…부실 털고 기업가치 제고 가속 페달",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035111",
+   "published": "2027-01-01 10:00",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "제약·바이오주, 삼성바이오로직스 8%대 도약에 셀트리온·유한양행도 ...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640537",
+   "published": "2027-01-01 10:00",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "올해 주식시장 전망은 '극과 극'",
+   "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=368303",
+   "published": "2027-01-01 10:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "빚 부담 낮추고 투자 세금 줄인다…2027년부터 달라지는 금융 지원 제도",
+   "url": "https://economist.co.kr/article/view/ecn202612310026",
+   "published": "2027-01-01 10:00",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2027 신년사로 본 대통령의 경제…성장 넘어 \"민생 역전\"",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319076",
+   "published": "2027-01-01 09:54",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "머스크 세계 부자 1위 재산 1260조원…이재용 95위·최태원 930위",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315875",
+   "published": "2027-01-01 09:50",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "빅테크 작년 성적표 '대반전'...엔비디아 울 때 웃은 기업은",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010016&t=NN",
+   "published": "2027-01-01 09:41",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[오늘의 금시세] 순금 한 돈 67만5000원…JP모건·UBS 새해 금값 전망, 8...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315865",
+   "published": "2027-01-01 09:40",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99560",
+   "published": "2027-01-01 09:36",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "국제 금값, 연말 3,579달러선 회복…13년 만에 최대 연간 하락폭",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=856697",
+   "published": "2027-01-01 09:36",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[신년기획③]새해 내 지갑은 두둑해질까…주목해야 할 경제 변수 5가지",
+   "url": "https://www.mediapen.com/news/view/1148219",
+   "published": "2027-01-01 09:32",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "머스크, 1260조원 굳건한 '세계 1위'…불륜 스캔들 휩쓴 젠슨 황 16위 추...",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70617",
+   "published": "2027-01-01 09:30",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "달러 2015년 이후 최대 강세...유로·엔 밀릴 때 원화는 반도체 호황에 ...",
+   "url": "https://www.chosun.com/economy/money/2027/01/01/YKERS5RUBNHNFIOQQZKD33TXSU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "published": "2027-01-01 09:13",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "5대 금융지주 회장 \"올해 코스피 9,000도 가능…AI 투자 속도가 변수\"",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102040",
+   "published": "2027-01-01 09:07",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [...",
+   "url": "https://www.ddaily.co.kr/page/view/2026123016433259590",
+   "published": "2027-01-01 09:00",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "1월 4일 증시 개장 오전 10시… 넥스트레이드 개장시간도 10시 0분 30초",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089587",
+   "published": "2027-01-01 08:56",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "모더나, 연간 764% 상승하며 미국 증시 정상 등극…255.01달러로 장 마감",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=856688",
+   "published": "2027-01-01 08:56",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[뉴욕마켓워치] 일출 앞서 원유가 먼저 튀어올랐네…주식·채권↓달러↑",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452173",
+   "published": "2027-01-01 08:46",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2026년 뒤흔든 '증시 파탄'…국민의힘, 새해엔 특검·국조 관철할 수 있...",
+   "url": "https://www.dailian.co.kr/news/view/1734601/?sc=Naver",
+   "published": "2027-01-01 08:40",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "테슬라, 뉴욕증시 약세에도 이틀 연속 상승…389.99달러 마감",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=856681",
+   "published": "2027-01-01 08:38",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "알루미늄 수요 확대 기대…조일알미늄·삼아알미늄 주목",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519850",
+   "published": "2027-01-01 08:36",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "붉은 양의 해, 87세대와 26세대의 충돌: 슬로우레터 1월1일.",
+   "url": "https://slownews.kr/172124",
+   "published": "2027-01-01 08:30",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "BHP·리오틴토에 4억달러 넘는 거래…글로벌 광산주 움직였다",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519847",
+   "published": "2027-01-01 08:22",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "희토류·은·리튬株 거래대금 14억달러…MP머터리얼즈·헤클라 마이닝에...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519846",
+   "published": "2027-01-01 08:16",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "코스피 22.9% 상승한 5177선 마감…코스닥은 15.8% 하락",
+   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316256",
+   "published": "2027-01-01 08:00",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "올해 코스피 4000~9000 전망…주도주는 여전히 '반도체'[붉은양랠리 올까...",
+   "url": "https://www.newsis.com/view/NISX20261231_0003931251",
+   "published": "2027-01-01 08:00",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "엔비디아·마이크론에 369억달러 몰렸다…월가 돈의 방향은 AI 반도체",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839",
+   "published": "2027-01-01 07:56",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "미국 사이버보안 ETF 6개월 64% 상승…안랩·지니언스도 기회 잡나",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519838",
+   "published": "2027-01-01 07:48",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "올해 한국 증시를 가를 변수는…반도체 쥐고 코스닥 보라[주末머니]",
+   "url": "https://view.asiae.co.kr/article/2026123017393009874",
+   "published": "2027-01-01 07:45",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2027 코스피 전망 4300~9000… 연준 금리·반도체 수출통제가 변수",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
+   "published": "2027-01-01 07:44",
+   "topic": "증시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼성바이오, 임단협 가결에 안도 랠리…이엔셀은 EN001 기술이전 기대 ...",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01843366648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "published": "2027-01-01 07:32",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "\"엔비디아 말고 뭘 사야 하나\"…월가가 주목한 올해의 투자처",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026122916401508625",
+   "published": "2027-01-01 07:32",
+   "topic": "바이오",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[美증시 특징주] 나스닥 대형주중 스페이스X·테슬라만 강세…앤트로픽...",
+   "url": "https://www.mediapen.com/news/view/1148383",
+   "published": "2027-01-01 06:24",
+   "topic": "자동차",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[증시 2027 ②] 반도체 다음 주도주 누구?… 올해 유망 업종은",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004033",
+   "published": "2027-01-01 06:20",
+   "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  }
+ ],
+ "ledger": {
+  "total": 5,
+  "win_rate": 0.0,
+  "avg_return": -11.63,
+  "median_return": -12.96,
+  "avg_days": 5,
+  "best": {
+   "name": "코웨이",
+   "return_pct": -6.2
+  },
+  "worst": {
+   "name": "뉴파워프라즈마",
+   "return_pct": -16.5
+  }
+ },
+ "universe_scanned": 6,
+ "ai_calls": 0,
+ "ai_usage": {
+  "by_model": {},
+  "estimated_cost_usd": 0.0
+ }
+}
