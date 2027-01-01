@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2027-0101",
  "issue_no": 97,
- "published_at": "2027-01-01T10:31:32+09:00",
+ "published_at": "2027-01-01T10:50:40+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiaqHGSssXW94JR7CARn1, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiarjtaMU2MpfNPqyWa3A, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 88
  },
  "models": {
@@ -150,6 +150,46 @@
  "rejected": [],
  "newsroom": [
   {
+   "title": "한은 올해 성장률 4.1%·정부 3.9% 전망…반도체 호황 내년까지",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247744",
+   "published": "2027-01-01 10:46",
+   "topic": "금융",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "머스크 세계 부호 1위···이재용, 58계단 올라 95위",
+   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426164",
+   "published": "2027-01-01 10:44",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "새해 전문가들이 추천하는 ETF는…\"로봇·보안·고배당\"",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247747",
+   "published": "2027-01-01 10:40",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "삼전닉스에 대차게 물려있는데…1월은 반등할까[주末머니]",
+   "url": "https://view.asiae.co.kr/article/2026123110070576705",
+   "published": "2027-01-01 10:39",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최...",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024",
+   "published": "2027-01-01 10:36",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
    "title": "[2027 금융권 전망] 금리 상승에 이자이익·조달비용 희비…은행·카드·...",
    "url": "https://thetracker.co.kr/View.aspx?No=4382127",
    "published": "2027-01-01 10:25",
@@ -198,14 +238,6 @@
    "watchlist_hits": []
   },
   {
-   "title": "'코리아 디스카운트'에서 '코리아 프리미엄'으로…주주환원 새 판 짠다",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035232",
-   "published": "2027-01-01 10:00",
-   "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[2027 산업 기상도] 토큰증권 원년·모험자본 20% 시대…증권사, 수익원...",
    "url": "https://www.goodkyung.com/news/articleView.html?idxno=295018",
    "published": "2027-01-01 10:00",
@@ -214,10 +246,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "'만년 저평가' 코스닥 체질 개선…부실 털고 기업가치 제고 가속 페달",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035111",
+   "title": "'코리아 디스카운트'에서 '코리아 프리미엄'으로…주주환원 새 판 짠다",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035232",
    "published": "2027-01-01 10:00",
-   "topic": "반도체",
+   "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -249,7 +281,7 @@
    "title": "2027 신년사로 본 대통령의 경제…성장 넘어 \"민생 역전\"",
    "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319076",
    "published": "2027-01-01 09:54",
-   "topic": "반도체",
+   "topic": "바이오",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -257,15 +289,7 @@
    "title": "머스크 세계 부자 1위 재산 1260조원…이재용 95위·최태원 930위",
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315875",
    "published": "2027-01-01 09:50",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "빅테크 작년 성적표 '대반전'...엔비디아 울 때 웃은 기업은",
-   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010016&t=NN",
-   "published": "2027-01-01 09:41",
-   "topic": "반도체",
+   "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -278,16 +302,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1...",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99560",
+   "title": "국제 금값, 연말 3,579달러선 회복…13년 만에 최대 연간 하락폭",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=856697",
    "published": "2027-01-01 09:36",
-   "topic": "금융",
+   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "국제 금값, 연말 3,579달러선 회복…13년 만에 최대 연간 하락폭",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=856697",
+   "title": "[뉴욕증시 주간결산] 연말 나흘 연속 하락…S&P500 주간 2.2%↓, 올해 6.1...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99560",
    "published": "2027-01-01 09:36",
    "topic": "환율·거시",
    "ticker_prices": [],
@@ -442,30 +466,6 @@
    "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089570",
    "published": "2027-01-01 07:44",
    "topic": "증시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "삼성바이오, 임단협 가결에 안도 랠리…이엔셀은 EN001 기술이전 기대 ...",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01843366648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "published": "2027-01-01 07:32",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "\"엔비디아 말고 뭘 사야 하나\"…월가가 주목한 올해의 투자처",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026122916401508625",
-   "published": "2027-01-01 07:32",
-   "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "[美증시 특징주] 나스닥 대형주중 스페이스X·테슬라만 강세…앤트로픽...",
-   "url": "https://www.mediapen.com/news/view/1148383",
-   "published": "2027-01-01 06:24",
-   "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
   }
