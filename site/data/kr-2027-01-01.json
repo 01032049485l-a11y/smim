@@ -3,14 +3,14 @@
  "market_group": "KR",
  "report_id": "SMIM-KR-2027-0101",
  "issue_no": 97,
- "published_at": "2027-01-01T11:04:11+09:00",
+ "published_at": "2027-01-01T11:27:31+09:00",
  "status": "ai_failure",
  "status_detail": {
   "ai_attempts": 1,
   "ai_failures": 1,
   "ai_fail_rate": 1.0,
   "ai_error_kind": "billing",
-  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ciasmdsjp687RemD8ukuo, path: /v1/messages, type: invalid_request_error)",
+  "ai_last_error": "Anthropic 호출 실패: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiauYqQ9fPkStBnD9KBZq, path: /v1/messages, type: invalid_request_error)",
   "consecutive_failure_days": 88
  },
  "models": {
@@ -150,6 +150,54 @@
  "rejected": [],
  "newsroom": [
   {
+   "title": "[5대 금융회장 전망] \"4% 성장, AI 투자에 달렸다... 코스피 최고 9000대\"",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892678",
+   "published": "2027-01-01 11:24",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "[2026 청와대 10대 뉴스] ‘권한’ 정면돌파·공공기관 이전…지지율은...",
+   "url": "https://www.asiatime.co.kr/article/20261231500282",
+   "published": "2027-01-01 11:18",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "2027년 코스피, 4000까지 밀리나 vs 9000 회복하나…‘극과 극’ 갈린 증...",
+   "url": "https://www.khan.co.kr/article/202701011116011",
+   "published": "2027-01-01 11:16",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "'-30%' 엔비디아 곡소리 나는데…\"그래도 사라\"는 까닭",
+   "url": "https://www.hankyung.com/article/2027010148677",
+   "published": "2027-01-01 11:11",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서...",
+   "url": "https://www.etnews.com/20270101000061",
+   "published": "2027-01-01 11:11",
+   "topic": "환율·거시",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "고점 대비 43% 추락한 엔비디아…월가가 낙관하는 이유",
+   "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010022&t=NN",
+   "published": "2027-01-01 11:04",
+   "topic": "반도체",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
    "title": "11년 만에 가장 센 달러…반도체 호황에 원화 8.5% '껑충'",
    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900480",
    "published": "2027-01-01 11:02",
@@ -198,50 +246,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "머스크 세계 부호 1위···이재용, 58계단 올라 95위",
-   "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426164",
-   "published": "2027-01-01 10:44",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "새해 전문가들이 추천하는 ETF는…\"로봇·보안·고배당\"",
-   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247747",
-   "published": "2027-01-01 10:40",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "삼전닉스에 대차게 물려있는데…1월은 반등할까[주末머니]",
-   "url": "https://view.asiae.co.kr/article/2026123110070576705",
-   "published": "2027-01-01 10:39",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "미국 증시, 2026년 마지막 거래일 하락 마감…S&P500 상승률 3년 만에 최...",
-   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=414024",
-   "published": "2027-01-01 10:36",
-   "topic": "반도체",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "[2027 금융권 전망] 금리 상승에 이자이익·조달비용 희비…은행·카드·...",
    "url": "https://thetracker.co.kr/View.aspx?No=4382127",
    "published": "2027-01-01 10:25",
    "topic": "금융",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "문전박대당하던 최태원…37년 뒤 그 동네서 젠슨 황과 치맥 [백서원의 ...",
-   "url": "https://www.dailian.co.kr/news/view/1734414/?sc=Naver",
-   "published": "2027-01-01 10:21",
-   "topic": "반도체",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -270,16 +278,16 @@
    "watchlist_hits": []
   },
   {
-   "title": "'코리아 디스카운트'에서 '코리아 프리미엄'으로…주주환원 새 판 짠다",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035232",
+   "title": "[2027 산업 기상도] 토큰증권 원년·모험자본 20% 시대…증권사, 수익원...",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=295018",
    "published": "2027-01-01 10:00",
    "topic": "증시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
   {
-   "title": "[2027 산업 기상도] 토큰증권 원년·모험자본 20% 시대…증권사, 수익원...",
-   "url": "https://www.goodkyung.com/news/articleView.html?idxno=295018",
+   "title": "'코리아 디스카운트'에서 '코리아 프리미엄'으로…주주환원 새 판 짠다",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2035232",
    "published": "2027-01-01 10:00",
    "topic": "증시",
    "ticker_prices": [],
@@ -334,26 +342,10 @@
    "watchlist_hits": []
   },
   {
-   "title": "[신년기획③]새해 내 지갑은 두둑해질까…주목해야 할 경제 변수 5가지",
-   "url": "https://www.mediapen.com/news/view/1148219",
-   "published": "2027-01-01 09:32",
-   "topic": "환율·거시",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
    "title": "머스크, 1260조원 굳건한 '세계 1위'…불륜 스캔들 휩쓴 젠슨 황 16위 추...",
    "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70617",
    "published": "2027-01-01 09:30",
    "topic": "바이오",
-   "ticker_prices": [],
-   "watchlist_hits": []
-  },
-  {
-   "title": "5대 금융지주 회장 \"올해 코스피 9,000도 가능…AI 투자 속도가 변수\"",
-   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102040",
-   "published": "2027-01-01 09:07",
-   "topic": "환율·거시",
    "ticker_prices": [],
    "watchlist_hits": []
   },
@@ -466,6 +458,14 @@
    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004033",
    "published": "2027-01-01 06:20",
    "topic": "2차전지",
+   "ticker_prices": [],
+   "watchlist_hits": []
+  },
+  {
+   "title": "외환위기 30년, 세번째 ‘7’의 해 …이번에도 ‘불의 기운’ 은 약해질...",
+   "url": "https://biz.heraldcorp.com/article/10985827?ref=naver",
+   "published": "2027-01-01 02:15",
+   "topic": "자동차",
    "ticker_prices": [],
    "watchlist_hits": []
   }
